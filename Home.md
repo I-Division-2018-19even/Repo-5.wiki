@@ -18,7 +18,6 @@ Should it be of voice command or manual command?|"|It should be interactive enou
 Should it include learning and stress reliving or only stress relieving?|"|It should intend towards only stress relieving
 Should it run on battery or electricity|"|Electricity
 
-
-
-
-
+Observations and from Lit.Survey|Requirements
+-|-
+Based on 
