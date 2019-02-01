@@ -20,4 +20,16 @@ Should it run on battery or electricity|"|Electricity
 
 Observations and from Lit.Survey|Requirements
 -|-
-Based on 
+Based on cost| About 4000/- 
+We are making the machine for the age group of 21-30|
+Usually bubbles have possibility to come in contact with human skin| Hence should be non-toxic
+
+## 1.1 Identifying client's objectives
+Sl.no|Objectives
+-|-
+01|The machine must be portable and attractive.
+02|The machine must be user friendly.
+03|The machine must be affordable.
+04|The machine must have good capacity.
+
+ 
