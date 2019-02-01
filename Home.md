@@ -55,8 +55,12 @@ Clean and hygienic|1|1|1|1|***|4
 5. Portable
 
 ## Problem definition 1.1
+ There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.  
 ## Problem definition 1.2
+There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.
 ## Problem definition 1.3
+There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.
+
  
 
 
