@@ -43,8 +43,8 @@ Objectives|User-friendly and sturdy|Affordable|Portable|Good capacity|clean and 
 -|-|-|-|-|-|-
 User-friendly and sturdy|***|1|1|1|0|3
 Affordable|0|***|1|1|0|2
-Portable|0|0|***|0|0|0
-Good capacity|0|0|1|***|0|1
+Portable|0|0|***|1|0|1
+Good capacity|0|0|0|***|0|0
 Clean and hygienic|1|1|1|1|***|4
 
 ### Ranking
