@@ -1,5 +1,5 @@
  
-(1).Projects of  Students from different colleges:
+## **(1).Projects of  Students from different colleges:**
  
 INSTRUMENTS USED IN THE MACHINE:
 a.	Milk carton 
@@ -16,7 +16,7 @@ e.	Blower: Something with a bit of puff will force the bubble liquid out of the 
 f.	Power : Any power source for the blower and the spinner 
 
 
-Simple  Bubble machine:
+## **Simple  Bubble machine:**
  
 The main components of a simple bubble machine are:
 a.	Plastic 
@@ -27,15 +27,13 @@ c.	Bubble solution:
 3.	Glycerin
 4.	Baking powder
 
- 
-
 
 Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
 a.	Metal base
-b.	 Body :  1. Shute
-              2.  Flap
-              3. Centre rod 
-              4.  Coin mesh
+b.	 Body:1.   Shute
+              2.   Flap
+              3.   Centre rod 
+              4.   Coin mesh
 c. Key
 d. Coupler nut
 e. Cylinder 
