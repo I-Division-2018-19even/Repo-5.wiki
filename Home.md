@@ -1,1 +1,3 @@
-
+# Useless Machine
+## Introduction
+A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering "hack", or as an intellectual joke. Devices which have no function or which malfunction are not considered to be "useless machines". The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own "off" switch. More elaborate devices and novelty to having some obvious function or entertainment value, have been based on these simple "useless machines". 
