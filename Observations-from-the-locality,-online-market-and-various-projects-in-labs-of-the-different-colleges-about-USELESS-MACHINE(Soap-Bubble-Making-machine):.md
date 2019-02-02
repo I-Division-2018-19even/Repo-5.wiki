@@ -30,13 +30,23 @@ c.	Bubble solution:
  
 
 
-
-Online and Market Made bubble machine: 
-The components of a market made developed bubble making machine are:
+Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
 a.	Metal base
-b.	 Body :  1. Gum shute
-              2.  Gum flap
+b.	 Body :  1. Shute
+              2.  Flap
               3. Centre rod 
               4.  Coin mesh
+c. Key
+d. Coupler nut
+e. Cylinder 
+f. Cylinder bands
+g. Spiral trays (not mandatory)
+h. Gum wheel
+i. Adjustable soap wheel
+j. Top cap
+
+
+
+
 
 
