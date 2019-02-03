@@ -187,7 +187,7 @@ For this build a big container is needed for the water, so a 5 litre water conta
 A 12 V battery is being used which can be step downed to 5V for the use of the board.
 
 ## **Components and Sub-components needed for Bubble making machine**
-Sl.No.|**Components or Parts Used**|**Description**
+Sl.No.|**Components or Parts Used**|**Description**|**Links**
 -|-|-
 1.|Arduino mega| A microcontroller board based on the ATmega2560 or 1280 chip. Both have different features and requirements. 
 2.|DPDT toggle| DPDT is a double pole double throw switch, it is equivalent to two SPDT switches. It routes two separate circuits, connecting each of two inputs to one of the two outputs. The position of the switch determines the number of ways in which each of the two contacts can be routed. 
