@@ -1,5 +1,6 @@
  
 ## **(1).Projects of  Students from different colleges:**
+![](https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg)
  
 INSTRUMENTS USED IN THE MACHINE:
 a.	Milk carton 
@@ -43,8 +44,7 @@ g. Spiral trays (not mandatory)
 h. Gum wheel
 i. Adjustable soap wheel
 j. Top cap
-![aa](https://www.bing.com/images/search?view=detailV2&id=BF2F8FD284E289D8A0FF93E82410569DC4CF8074&thid=OIP.iz34dVLnfw4GNfyc5OuPrAAAAA&mediaurl=https%3A%2F%2Fimages-na.ssl-images-amazon.com%2Fimages%2FI%2F41m2AC%252BmymL._SL500_AC_SS350_.jpg&exph=350&expw=350&q=Bubble+Machine+Bubble+mechanism&selectedindex=10&ajaxhist=0&vt=0&eim=1,6)
-
+![](http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg)
 
 
 
