@@ -16,7 +16,7 @@ e.	Blower: Something with a bit of puff will force the bubble liquid out of the 
 f.	Power : Any power source for the blower and the spinner 
 
 
-## **Simple  Bubble machine:**
+## **Automatic Durable Bubble Blower:**
  
 The main components of a simple bubble machine are:
 a.	Plastic 
