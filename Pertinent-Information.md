@@ -249,18 +249,30 @@ Breadboard|70/- to 80/-
 MATERIALS USED IN THE MACHINE:
 
 Milk carton
+
 Tupperware food storage
+
 Laser cut
+
 Orange acrylic
+
 Finger jointed trough
+
 The steps followed are as follows:
+
 Tools and Materials: It depends on different machine types what tools are to be needed.
+
 Trough: To hold the bubble solution. It needs to be waterproof and not too shallow , that’s it.
+
 Bubble ring: A ring of holes that will spin slowly through the trough picking up the bubble solution. As it lifts out of the trough the holes pass before a blower to form the bubbles.
+
 Motion: A slowly moving motor to spin the bubble ring. A continuous servo is required for this.
+
 Blower: Something with a bit of puff will force the bubble liquid out of the holes in the ring, forming bubbles.
+
 Power : Any power source for the blower and the spinner
-Automatic Durable Bubble Blower:
+
+***Automatic Durable Bubble Blower:***
 
 
 The main components of a simple/automatic bubble machine are:
@@ -268,12 +280,19 @@ The main components of a simple/automatic bubble machine are:
 
 
 Plastic box/container
+
 Finger joint trough
+
 Bubble solution
+
 Warm water
+
 Dish soap
+
 Glycerin
+
 Baking powder
+
 Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
 ![](http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg)
 
