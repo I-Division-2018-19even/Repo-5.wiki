@@ -3,7 +3,7 @@
 1. **Clients: Sanjeev kavale** 
 2. **Users**
 
-Questions such as|This question helps designer to| Answers given by client 
+**Questions such as**|**This question helps designer to**| **Answers given by client** 
 -|-|-
 What is meaning of stress relieving according to you?|Establish client's objectives| It should give peace of mind relaxing mind as much as possible.
 Should it reduce mental stress or physical stress?|"|It should reduce mental stress
