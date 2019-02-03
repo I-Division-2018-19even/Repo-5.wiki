@@ -113,60 +113,70 @@ Fig. 2.4
 
 A fully automated soap bubble maker machine that automatically produces bubbles using a motorized system. The mini machine runs on a 12V battery to produce bubbles. It has 2 speed options that allows us to control the rate at which bubbles are produced. The mini machine uses a smartly designed mechanism to perform this operation. It is made using a liquid tub, bubble wheel, rotator motor, blower motor, speed switch, supporting frame and battery. The bubble wheel is fabricated by punching equidistant circular holes in it to collect small amounts soap water. The rotator motor is used to drive this wheel slowly in order to achieve slow movement through the soap water. The blower motor consists of a fan which is mounted in 90 degree angle with respect to the wheel so as to blow bubbles through those holes. The motors are powered by a mini control circuitry that allows for 2 speed settings. The low speed is for a lower bubble flow rate while higher speed setting allows creating bubbles at a faster rate. Thus we successfully develop the automated bubble maker with dual speed settings.
 
-### 5. Bubble Soap Machine
+### 5. Smartphone Controlled Bubble Blower 
 
-![Bubble Soap Machine](https://youtu.be/Lq-RMis7YzY?t=274)
+![](https://hackster.imgix.net/uploads/attachments/727014/FQX9BA6JQWSVAW8.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-A bubble soap machine that produces bubbles. The machine runs on 9V battery. This is a simple bubble making machine whose main purpose is to create a playful and stress time.Bubble machine can both be playful for both adults as well as children.
-
-
-### 6. Simple Bubble Machine
+This project will show you how to make a DIY Dabble-controlled bubble machine.
 
 
-Its is a simple DIY project with plastic bottles, 2 plastic cups and drinking straws.It uses simple mechanism , as the fan rotates it takes up the liquid and the desktop fan blows and produces bubbles.
-* 2 plastic cups
-* 4 drinking straws
-* 8 paperclips
-* 8 plastic bottles (you will need plastic rings from plastic caps - tamper evident bands)
-* an iron nail or sewing pin
-* a pencil
-
-### 7. Bubble Blower Machine
-
-This is bubble machine which is made by using most of the scrap materials.
-The materials are :
-* A used perfume bottle
-* An CD 
-* Box 
-*Glue,wires
-* Dc motor
-* Fan
-* 9V Battery
+Whether you’re already a kid or not; you are going to become one as soon you see bubbles floating around you! You’ll be lying if you say that you don’t pop one on seeing one! Alas, everything isn’t the same for the one who’s blowing the bubbles. But things are going to change now, with the DIY Dabble-controlled Bubble Machine! This ain’t no regular bubbling blowing machine. You can wirelessly control it using Dabble, our ingeniously-developed project-making mobile app. You can download Dabble from here. With a foam sheet, servo, DC motor, blower, soap solution, your buddy evive, and some enthusiasm you have everything you need to make bubble blowing (and popping) more amusing and full of DIY!
 
 
-### 8. Bubble Machine using Arduino
-This is one complex bubble machine made using Arduino board.
-The materials required to make this machine are:
-* Ardino 
-* Moter 3-6 VDC
-* RC servo
-* Bubble wand 
-* Jack dc
-* Wire,wirecutter
-* Nuts and bolts
 
-### 9. Soap bubble machine 
+### 6. Bubble Machine
 
-This bubble making machine is made using ardino.
-A soap bubble is taken , remove its soapy liquid in saucer disassemble its ring shape part at attached with servo knob, programm servo to move 180 degree at zero degree int immersed in liquid at somewhat around 170-180 degree its in front of fan, fan will run when degree is greater than 170 degree thats it, upload it assemble it know setback and see how automatically bubble produce.
+![](http://cdnlab.makeblock.com/FjD8e73tSDJNZZj-S5bEDY76TyfL?imageMogr2/thumbnail/765x/gravity/Center)
 
-Materials required are:
-1. BUBBLE SOAP TOY
-2. ARDUINO UNO
-3. SERVO MOTOR TOWER PRO 9G
-4. 5V DC MOTOR WITH FAN
-5. L293D
-6. SOME HARDWARES
+When human motion detected, this device will make bubbles with fan and soap water.
+
+This machine is made using Ardino board.
+
+* 1 x Me Orion·1 x Me 130 DC Motor
+* 1 x 9g Micro Servo
+* 1 x Me RJ25 Adapter
+* 1 x Me PIR motion sensor·Soap Water
+* 1 x Paper Cup·1 x Plastic Ring
+* 1 x DIY Mount Support
+* 1 x Battery Holder for (6)AA
+* 1 x Base Bracket
+* 2 x RJ25 cable-20cm
+
+
+### 7. Gigantic Bubble Generator
+
+![](https://1abxf1rh6g01lhm2riyrt55k-wpengine.netdna-ssl.com/wp-content/uploads/make-images/4xoMQWuNuDjHZHrn.jpg)
+
+Combine the ingredients for the bubble mixture and let it stand for 24 hours, ideally in a refrigerator. Fill a tub, place it below the Bubblebot, and power it up.
+
+Watch how it works, and make adjustments by modifying the source code (speed and duration of arms spreading, number of spreading iterations), by raising or lowering the tub, or by setting up in different locations.
+
+Tips for Happy Bubbling
+
+Pick a humid day, as cool as possible.
+Avoid direct sunlight on the bubbles.
+Pick places with steady wind flow or operate indoors. If you want to try for stronger wind, substitute a car fan for the computer fan, and experiment with different fan positions.
+To focus the air more efficiently into the cord loop, add a paper duct in front of your fan. Just roll up and tape a piece of printer paper or cardstock about the same size as your fan’s blade circumference, then tape this duct to the fan.
+Decorate your Bubblebot! I added color to mine by slitting foam pool noodles along their length, about 2/3 of the way deep, wrapping them around the sawhorse legs, and securing with zip ties. I cut and applied more noodle foam to other wood surfaces using hot glue.
+
+
+### 8. Arduino absentmindedly blows bubbles
+![](https://hackadaycom.files.wordpress.com/2016/07/lazy-bubble-blowing-robot-featured2.gif?w=800&zoom=2)
+
+
+Arduino uses a servo motor to dip a bubble wand into soap solution and then pulls it in front of a fan. The entire operation repeats over and over again.
+if you know how to drive a servo motor from an Arduino, the rest is pretty easy to figure out. Look closely at the motion of the robot. What is often accomplished with a spinning wheel of bubble wands and a constant fan becomes much more interesting when applied intermittently. The lazy cadence is what you expect to see from human operation and that adds something to the effect.
+
+### 9. Texting a Bubble Gun (SMS with Arduino)
+
+
+![](https://vimeo.com/74854661)
+
+The usage of texting (SMS) for IoT (Internet of Things) and M2M (Machine to Machine communication). Therefore a cheap bubble gun is disassembled (usually less than 5 euros).
+In the next step  bypass the batteries and the trigger with soldering two cables directly to the gun’s electronic circuit. That’s the fiddly part.
+The rest is just using an Arduino with a GSM shield, connecting it to a relay and plugging in the cables from the bubble gun.
+Controlling this via phone is only one option. You also can use an API with any of your applications like Global SMS API or combine it with voice via Telekom Tropo.
+
 
 ### 10. DIY bubble machine using Arduino
 
