@@ -278,16 +278,26 @@ Every kind of (market)bubble making machine has different components and mechani
 ![](http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg)
 
 a. Metal base
+
 b. Body:
+
 Shute
 Flap
 Centre rod
 Coin mesh
+
 c. Key
+
 d. Coupler nut
+
 e. Cylinder
+
 f. Cylinder bands
+
 g. Spiral trays (not mandatory)
+
 h. Gum wheel
+
 i. Adjustable soap wheel
+
 j. Top cap 
