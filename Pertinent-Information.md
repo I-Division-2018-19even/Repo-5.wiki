@@ -211,6 +211,18 @@ Sl.No.|**Components or Parts Used**|**Description**
 7.|Breadboard|These are designed to work with the through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board that are plated with a thin copper coating, which allows the component's lead to be soldered to the board.
 8.|1-Arduino Pro Micro|The Arduino Pro Mini is intended for advanced users who require flexibility, low-cost, and small size. It comes with the minimum of components (no on-board USB or pin headers) to keep the cost down. It's a good choice for a board you want to leave embedded in a project.
 
+**Materials used**|**Cost(INR)**
+-|-
+Arduino mega|600/- to 700/- 
+DPDT toggle| approx. 105/-
+Arduino uno cardboard|399/- to 496/-
+Servo motor|115/- to 495/-
+Arduino Leonardo|558/- to 998/-
+Bluetooth module|294/-
+Breadboard|70/- to 80/-
+1-Arduino pro micro|749/-
+**Total**|
+
 
 # Reference
 * Fig. 1.1 https://www.ablenetinc.com/bubble-machine. 
