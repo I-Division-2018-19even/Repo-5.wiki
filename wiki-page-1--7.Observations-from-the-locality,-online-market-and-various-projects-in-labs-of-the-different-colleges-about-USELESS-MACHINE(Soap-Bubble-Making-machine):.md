@@ -20,13 +20,14 @@ f.	Power : Any power source for the blower and the spinner
 ## **Automatic Durable Bubble Blower:**
  
 The main components of a simple bubble machine are:
-a.	Plastic 
+a.	Plastic box
 b.	Finger joint trough
-c.	Bubble solution:
-1.	Warm water
-2.	Dish soap
-3.	Glycerin
-4.	Baking powder
+c.	Bubble solution
+d.	Warm water
+e.	Dish soap
+f.	Glycerin
+g.	Baking powder
+
 
 
 Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
