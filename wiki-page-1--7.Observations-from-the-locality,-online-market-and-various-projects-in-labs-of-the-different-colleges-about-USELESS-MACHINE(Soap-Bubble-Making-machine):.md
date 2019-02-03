@@ -18,6 +18,7 @@ f.	Power : Any power source for the blower and the spinner
 
 
 ## **Automatic Durable Bubble Blower:**
+![](https://camo.githubusercontent.com/4eef1b9679a806cfffeda2e8aae78114364a5652/68747470733a2f2f696d616765732d6e612e73736c2d696d616765732d616d617a6f6e2e636f6d2f696d616765732f492f383170415a453771426e4c2e5f534c313530305f2e6a7067)
  
 The main components of a simple bubble machine are:
 a.	Plastic box
