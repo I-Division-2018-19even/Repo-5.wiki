@@ -186,11 +186,11 @@ Controlling this via phone is only one option. You also can use an API with any 
 For this build a big container is needed for the water, so a 5 litre water container is taken. The top part is cut out, leaving a back to it so servo can be attached to it . The servo and the dc motor is being used here. a dipping stick is used ,which is taken from kids game  and last but not least a  Arduino like board is used.
 A 12 V battery is being used which can be step downed to 5V for the use of the board.
 
-
+## **Components and Sub-components needed for Bubble making machine**
 Sl.No.|**Components or Parts Used**|**Description**
 -|-|-
 1.|Arduino mega| A microcontroller board based on the ATmega2560 or 1280 chip. Both have different features and requirements. 
-2.|DPDT toggle used| DPDT is a double pole double throw switch, it is equivalent to two SPDT switches. It routes two separate circuits, connecting each of two inputs to one of the two outputs. The position of the switch determines the number of ways in which each of the two contacts can be routed. 
+2.|DPDT toggle| DPDT is a double pole double throw switch, it is equivalent to two SPDT switches. It routes two separate circuits, connecting each of two inputs to one of the two outputs. The position of the switch determines the number of ways in which each of the two contacts can be routed. 
 3.|Arduino Uno Cardboard| It is a microcontroller based on the ATmega328. 
 4.|Servo Motor | Working of a Servo Motor. The Servo Motor basically consists of a DC Motor, a Gear system, a position sensor and a control circuit. The DC motors get powered from a battery and run at high speed and low torque. The Gear and shaft assembly connected to the DC motors lower this speed into sufficient speed and higher torque.  
 5.|Arduino Leonardo| The Arduino Leonardo, Leonardo ETH and Micro boards use an ATmega32U4 to offer you more functionalities compared to Uno. The Leonardo, Leonardo ETH and Micro are programmed using the Arduino Software (IDE)
