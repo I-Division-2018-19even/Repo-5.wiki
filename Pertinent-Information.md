@@ -240,3 +240,54 @@ Breadboard|70/- to 80/-
 * Fig. 2.8 https://hackaday.com/2016/07/30/arduino-absentmindedly-blows-bubbles/
 * Fig. 2.9 https://www.instructables.com/id/SOAP-BUBBLE-MACHINE-ARDUINO-OVERVIEW/
 * Fig. 2.11 https://www.gadgetronicx.com/diy-bubble-machine/
+
+
+1.Projects of Students from different colleges:
+![](https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg)
+
+
+MATERIALS USED IN THE MACHINE:
+
+Milk carton
+Tupperware food storage
+Laser cut
+Orange acrylic
+Finger jointed trough
+The steps followed are as follows:
+Tools and Materials: It depends on different machine types what tools are to be needed.
+Trough: To hold the bubble solution. It needs to be waterproof and not too shallow , that’s it.
+Bubble ring: A ring of holes that will spin slowly through the trough picking up the bubble solution. As it lifts out of the trough the holes pass before a blower to form the bubbles.
+Motion: A slowly moving motor to spin the bubble ring. A continuous servo is required for this.
+Blower: Something with a bit of puff will force the bubble liquid out of the holes in the ring, forming bubbles.
+Power : Any power source for the blower and the spinner
+Automatic Durable Bubble Blower:
+
+
+The main components of a simple/automatic bubble machine are:
+![](https://tse1.mm.bing.net/th?id=OIP.ZkhKVyJ77ImngEPLkglD0QAAAA&pid=15.1&P=0&w=300&h=300)
+
+
+Plastic box/container
+Finger joint trough
+Bubble solution
+Warm water
+Dish soap
+Glycerin
+Baking powder
+Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
+![](http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg)
+
+a. Metal base
+b. Body:
+Shute
+Flap
+Centre rod
+Coin mesh
+c. Key
+d. Coupler nut
+e. Cylinder
+f. Cylinder bands
+g. Spiral trays (not mandatory)
+h. Gum wheel
+i. Adjustable soap wheel
+j. Top cap 
