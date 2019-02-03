@@ -5,6 +5,7 @@ A useless machine is a device which has a function but no direct purpose. It may
 The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own "off" switch. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple "useless machines".
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/UselessMachine.png)
+**Fig. 1**
 
 **Need Statement**:
 
@@ -19,7 +20,7 @@ The Bubble Machine is a placed novelty mechanism that produces colorful bubble e
 
 
 ![Switch Adapted Bubble Machine](https://www.ablenetinc.com/media/catalog/product/cache/1/thumbnail/9df78eab33525d08d6e5fb8d27136e95/3/0/300bpbmk-bubble-machine.png)                                        
-                                                Fig. 1.1
+                                                **Fig. 1.1**
 
 The electronic Bubble Machine is a great option for providing hours of interactive entertainment! This device works great while connected to the supplied 3V A/C power supply (included), or add 2 C-size batteries (batteries not included) while using it on-the-go! Pair with the PowerLink 4 control unit for cause and effect play. This device also includes one bottle of Bubble Juice (1 Quart), but for non-stop fun, we recommend purchasing additional juice.
 
@@ -28,14 +29,14 @@ This toy is permanently adapted and requires one switch .
 
 ### 2. Unido Box Bubble Machine
 
-![Unido Box Bubble Machine](https://images-na.ssl-images-amazon.com/images/I/41lKw9mXihL.jpg)Fig. 1.2
+![Unido Box Bubble Machine](https://images-na.ssl-images-amazon.com/images/I/41lKw9mXihL.jpg)**Fig. 1.2**
 
 This bubble machine is made by brand Unido Box .This bubble machine is black in color and has attachable LED Mini Strobe Light and it is giving party DJ Halloween lighting stage effects. Its is easy to use - just set the machine on an even surface, pour bubble juice in, switch the machine on, and let the bubble magic begin automatically .Lightweight and portable - the machine goes wherever bubbles are needed comes with a handle for easy carrying.
 
 ### 3. Automatic Durable Bubble Blower
 
 ![Automatic Durable Bubble Blower ](https://images-na.ssl-images-amazon.com/images/I/81pAZE7qBnL._SL1500_.jpg)
-Fig. 1.3
+**Fig. 1.3**
 
 KID-FRIENDLY DESIGN : Fun, bright Dolphin shape will delight kids of all ages as they watch loads of exciting bubbles pour out of its mouth in a continuous stream! Simple and easy for kids to operate and refill. 8 OZ BUBBLE SOLUTION INCLUDED.
 AMAZING OUTPUT :-  A quite yet powerful and 10 spinning wands pour out more than 500 bubbles/ minute, thrilling kids and pets alike.
@@ -46,7 +47,7 @@ VERSATILE & DELIGHTFUL :  Can be used indoors or outdoors. Celebrate birthday pa
 ### 4. Geekper Bubble Machine
 
 ![Geekper Bubble Machine](https://images-na.ssl-images-amazon.com/images/I/71ibnzGIcML._SL1500_.jpg)
-Fig. 1.4
+**Fig. 1.4**
 
 Oodles of Bubbles: built-in a high performance motor to produce more than 800 bubbles per minute. Create whirlpools of fun no matter how big the party.
 
@@ -61,7 +62,7 @@ Safe & versatile: Made with nontoxic ABS plastic for child-friendly use. Perfect
 ### 5. Gazillion Bubbles Hurricane Machine
 
 ![Gazillion Bubbles Hurricane Machine](https://images-na.ssl-images-amazon.com/images/I/61jTDlYVI1L._SL1080_.jpg)
-Fig. 1.5
+**Fig. 1.5**
 
 The original Gazillion bubble machine makes 500 bubbles per minute!
 Features the one and only Gazillion Solution!
@@ -76,7 +77,7 @@ Requires 6 AA batteries, not included. Appropriate for ages 3 years and up.
 
 ### 1. Bubble Machine
 
-![Bubble Machine](https://cdn.instructables.com/F2D/ROPJ/H006CBYM/F2DROPJH006CBYM.LARGE.jpg) Fig 2.1
+![Bubble Machine](https://cdn.instructables.com/F2D/ROPJ/H006CBYM/F2DROPJH006CBYM.LARGE.jpg) **Fig 2.1**
 
 This bubble machine is made by Jayefuu. The reason for making this bubble machine was to give a playful time  for toddlers.The things required for this project are...
 
@@ -92,14 +93,16 @@ Power: A power source or two for the blower and spinner.
 
 ### 2. Bubblesteen Bubble Machine
 
-![Bubblesteen Bubble Machine](https://cdn.instructables.com/FCY/RR8R/G8LC7MSO/FCYRR8RG8LC7MSO.LARGE.jpg) Fig 2.2
+![Bubblesteen Bubble Machine](https://cdn.instructables.com/FCY/RR8R/G8LC7MSO/FCYRR8RG8LC7MSO.LARGE.jpg) 
+
+**Fig 2.2**
 
 This project came about after playing around with pan and tilt using servos. Most of the pan and tilt senereos I saw involved using webcams or some type of camera, which pan and tilt is perfect for. 
 Arduino Duemilanove,motor shield,micro servos,DC toy motor,nuts and bolts of various sizes,diamond plate,aluminum channel,1/4" acrylic sheet,acrylic adhesive.
 
 ### 3. Bubble Machine With Little Bits
 
-![Bubble Machine with little bits](https://cdn.instructables.com/FYW/30BE/IQ8SDKJB/FYW30BEIQ8SDKJB.LARGE.jpg) Fig 2.3
+![Bubble Machine with little bits](https://cdn.instructables.com/FYW/30BE/IQ8SDKJB/FYW30BEIQ8SDKJB.LARGE.jpg) **Fig 2.3**
 
 This is a bubble machine controlller by a push button, in this case we're using a 9V battery for power , a button for control the fan. This can use for kids tha like bubble.
 The materials are:
@@ -109,13 +112,15 @@ The materials are:
 ### 4. Automatic Bubble Maker
  
 ![Automatic Bubble Maker](https://nevonprojects.com/wp-content/uploads/2017/10/automatic-bubble-maker.jpg) 
-Fig. 2.4
+**Fig. 2.4**
 
 A fully automated soap bubble maker machine that automatically produces bubbles using a motorized system. The mini machine runs on a 12V battery to produce bubbles. It has 2 speed options that allows us to control the rate at which bubbles are produced. The mini machine uses a smartly designed mechanism to perform this operation. It is made using a liquid tub, bubble wheel, rotator motor, blower motor, speed switch, supporting frame and battery. The bubble wheel is fabricated by punching equidistant circular holes in it to collect small amounts soap water. The rotator motor is used to drive this wheel slowly in order to achieve slow movement through the soap water. The blower motor consists of a fan which is mounted in 90 degree angle with respect to the wheel so as to blow bubbles through those holes. The motors are powered by a mini control circuitry that allows for 2 speed settings. The low speed is for a lower bubble flow rate while higher speed setting allows creating bubbles at a faster rate. Thus we successfully develop the automated bubble maker with dual speed settings.
 
 ### 5. Smartphone Controlled Bubble Blower 
 
 ![](https://hackster.imgix.net/uploads/attachments/727014/FQX9BA6JQWSVAW8.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+**Fig 2.5**
 
 This project will show you how to make a DIY Dabble-controlled bubble machine.
 
@@ -127,6 +132,8 @@ Whether you’re already a kid or not; you are going to become one as soon you s
 ### 6. Bubble Machine
 
 ![](http://cdnlab.makeblock.com/FjD8e73tSDJNZZj-S5bEDY76TyfL?imageMogr2/thumbnail/765x/gravity/Center)
+
+**Fig 2.6**
 
 When human motion detected, this device will make bubbles with fan and soap water.
 
@@ -145,7 +152,10 @@ This machine is made using Ardino board.
 
 ### 7. Gigantic Bubble Generator
 
+
 ![](https://1abxf1rh6g01lhm2riyrt55k-wpengine.netdna-ssl.com/wp-content/uploads/make-images/4xoMQWuNuDjHZHrn.jpg)
+**Fig 2.7**
+
 
 Combine the ingredients for the bubble mixture and let it stand for 24 hours, ideally in a refrigerator. Fill a tub, place it below the Bubblebot, and power it up.
 
@@ -163,6 +173,7 @@ Decorate your Bubblebot! I added color to mine by slitting foam pool noodles alo
 ### 8. Arduino absentmindedly blows bubbles
 ![](https://hackadaycom.files.wordpress.com/2016/07/lazy-bubble-blowing-robot-featured2.gif?w=800&zoom=2)
 
+**Fig 2.8**
 
 Arduino uses a servo motor to dip a bubble wand into soap solution and then pulls it in front of a fan. The entire operation repeats over and over again.
 if you know how to drive a servo motor from an Arduino, the rest is pretty easy to figure out. Look closely at the motion of the robot. What is often accomplished with a spinning wheel of bubble wands and a constant fan becomes much more interesting when applied intermittently. The lazy cadence is what you expect to see from human operation and that adds something to the effect.
@@ -171,6 +182,7 @@ if you know how to drive a servo motor from an Arduino, the rest is pretty easy 
 
 
 ![](https://vimeo.com/74854661)
+**Fig 2.9**
 
 The usage of texting (SMS) for IoT (Internet of Things) and M2M (Machine to Machine communication). Therefore a cheap bubble gun is disassembled (usually less than 5 euros).
 In the next step  bypass the batteries and the trigger with soldering two cables directly to the gun’s electronic circuit. That’s the fiddly part.
@@ -181,10 +193,11 @@ Controlling this via phone is only one option. You also can use an API with any 
 ### 10. DIY bubble machine using Arduino
 
 ![DIY bubble machine using Ardunio](https://www.gadgetronicx.com/wp-content/uploads/2018/06/bubble-machine.jpg)
-
+**2.11**
 
 For this build a big container is needed for the water, so a 5 litre water container is taken. The top part is cut out, leaving a back to it so servo can be attached to it . The servo and the dc motor is being used here. a dipping stick is used ,which is taken from kids game  and last but not least a  Arduino like board is used.
 A 12 V battery is being used which can be step downed to 5V for the use of the board.
+
 
 
 Sl.No.|**Components or Parts Used**|**Description**
@@ -199,3 +212,19 @@ Sl.No.|**Components or Parts Used**|**Description**
 8.|1-Arduino Pro Micro|The Arduino Pro Mini is intended for advanced users who require flexibility, low-cost, and small size. It comes with the minimum of components (no on-board USB or pin headers) to keep the cost down. It's a good choice for a board you want to leave embedded in a project.
 
 
+# Reference
+* Fig. 1.1 https://www.ablenetinc.com/bubble-machine. 
+* Fig. 1.2 https://www.amazon.in/Unido-Box-Bubble-Machine-Attachable/dp/B01M1RGDKG?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_EAIaIQobChMI6JT8p7Oc4AIVxgorCh0SwwoHEAYYASABEgIl8vD_BwE_k_&gclid=EAIaIQobChMI6JT8p7Oc4AIVxgorCh0SwwoHEAYYASABEgIl8vD_BwE
+* Fig. 1.3 https://www.amazon.com/Bubble-Machine-Automatic-Durable-Bubbles/dp/B072L6MNX1
+* Fig. 1.4 https://www.amazon.com/Machine-Geekper-Automatic-Solution-Colorful/dp/B074XDV7XC
+* Fig. 1.5 https://www.amazon.com/Gazillion-Bubbles-Hurricane-Machine-Colors/dp/B00OZECKFK
+* Fig. 2.1 https://www.instructables.com/id/Bubble-Machine/
+* Fig. 2.2 https://www.instructables.com/id/Bubblesteen-Bubble-Machine/
+* Fig. 2.3 https://www.instructables.com/id/How-to-Make-a-Bubble-Machine-With-Little-Bits/
+* Fig. 2.4 https://nevonprojects.com/automatic-bubble-maker-with-speed-control/
+* Fig. 2.5 https://create.arduino.cc/projecthub/theSTEMpedia/smartphone-controlled-bubble-blower-using-arduino-59bcce
+* Fig. 2.6 https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
+* Fig. 2.7 https://makezine.com/projects/make-28/gigantic-bubble-generator/
+* Fig. 2.8 https://hackaday.com/2016/07/30/arduino-absentmindedly-blows-bubbles/
+* Fig. 2.9 https://www.instructables.com/id/SOAP-BUBBLE-MACHINE-ARDUINO-OVERVIEW/
+* Fig. 2.11 https://www.gadgetronicx.com/diy-bubble-machine/
