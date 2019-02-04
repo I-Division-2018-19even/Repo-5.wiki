@@ -8,17 +8,18 @@
 -|-|-
 What is meaning of stress relieving according to you?|Objectives| It should give peace of mind relaxing mind as much as possible.
 Should it reduce mental stress or physical stress?|Objective|It should reduce mental stress
-What other features are expected?|Objective|Portable , attractive , aroma(good fragrance)and good entertainment.
+What other features are expected?|Objective|Portable , attractive , aroma(good fragrance) etc
 How much time should each spin last?|Objective|3 to 4 hours.
-How much should it cost?|Constraints|Around 4000
+How much should it cost?|Constraints|Around 4000 rupees.
 How much space should it cover?|Constraints|It should take minimum table space.
 Should it be indoor or outdoor type?|Constraints|Indoor type
-Age group it should focus on?|Constaraints|20-30
+Age group it should focus on?|Constaraints|20-30 years.
+Should it run on battery or electricity|Constraints|Electricity
 Should it be automatic?|Constraints| NO.But manual.
 Should it interact with client?|Function|Yes,interaction is a must.
 Should it be of voice command or manual command?|Function|More convenient way to bring out best interaction between the machine and humans must be done
-Should it include learning and stress reliving or only stress relieving?|Function|It should intend towards only stress relieving
-Should it run on battery or electricity|Function|Electricity
+Should it include learning and stress reliving or only stress relieving?|Function|It should intend towards stress relieving and entertainment.
+
 
 
 
@@ -71,7 +72,7 @@ Clean|1|1|1|1|***|4
 **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group of 20-30. It should be accessible in their cabin itself and work on given respective stimuli.**
 
 ## Problem definition 1.3
-**There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 Rupees taking minimum table space.Made for the age group 20-30 it should be accessible in their cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.**
+**There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 Rupees taking minimum table space.Made for the age group 20-30 years it should be accessible in their cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.**
 
  
 
