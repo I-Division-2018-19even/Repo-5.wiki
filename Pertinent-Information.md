@@ -213,7 +213,7 @@ Arduino mega|ELECTRONICS|A microcontroller board based on the ATmega2560 or 1280
 1 x Me Orion·1 x Me 130 DC Motor|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x 9g Micro Servo|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x Me RJ25 Adapter|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
-1 x Paper Cup·1 x Plastic Ring|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
+1 x Paper Cup·1 x Plastic Ring|-|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x DIY Mount Support|MECHAINICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x Battery Holder for (6)AA|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 2 x RJ25 cable-20cm|MECHANICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
@@ -228,7 +228,7 @@ Arduino mega|600/- to 700/-
 1 x Me Orion·1 x Me 130 DC Motor|558/- to 998/-
 1 x DIY Mount Support|299/-
 2 x RJ25 cable-20cm|170/- to 250/-
-**Total**|
+**Total**|Max. 3343/-
 
 
 # Reference
