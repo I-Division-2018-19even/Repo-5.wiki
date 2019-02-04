@@ -43,19 +43,19 @@ Sl.no|Objectives
 
 ## 1.2 Prioritize the identified design objectives 
 
-Objectives|Interactive|Affordable|Portable|Sturdy|Clean|score
--|-|-|-|-|-|-
-Interactive|***|1|1|1|4
+Objectives|Interactive|Affordable|Portable|Clean|score
+-|-|-|-|-|-
+Interactive|***|1|1|1|3
 Affordable|0|***|1|0|1
-Portable|0|1|***|0|2
-Clean|0|1|1|***|3
+Portable|0|1|***|0|1
+Clean|0|1|1|***|2
 
 ### Ranking
 1. Interactive.
 2. Clean.
 3. Portable.
 4. Affordable.
-5. Sturdy.
+
 
 
 ## Problem definition 1.1
