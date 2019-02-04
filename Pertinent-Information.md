@@ -227,6 +227,23 @@ Me 130 DC Motor|ELECTRONICS|Me 130 DC Motor Pack is a funny package that comes w
 1 x Battery Holder for (6)AA|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 2 x RJ25 cable-20cm|MECHANICAL|Compatible with Makeblock electronic modules. Length: 20cm. Sold in pack of 4.|https://store.makeblock.com/6p6c-rj25-cable-20cm-4-pack
 
+Arduino Mega:
+
+1*Me Orion:
+
+Me 130 DC motor:
+
+9gm Micro servo:
+
+1*Me RJ25 Adapter:
+
+2*RJ25 Cable/3*RJ25 Cable:
+
+1*Mount Support: 
+
+Battery Holder:
+
+
 # 1.Projects of Students from different colleges:
 ![](https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg)
 
