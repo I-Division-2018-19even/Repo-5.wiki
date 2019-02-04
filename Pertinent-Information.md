@@ -279,10 +279,10 @@ Every kind of (market)bubble making machine has different components and mechani
 * a. Metal base
 
 * b. Body:
-         *  Shute
-*          Flap
-*          Centre rod
-*            Coin mesh
+          1. Shute
+          2.   Flap
+          3.   Centre rod 
+          4.   Coin mesh
 
 * c. Key
 
