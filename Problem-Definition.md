@@ -44,9 +44,9 @@ Sl.no|Objectives
 
 ## 1.2 Prioritize the identified design objectives 
 
-Objectives|User-friendly|Affordable|Portable|Sturdy|clean  |score
+Objectives|interactive|Affordable|Portable|Sturdy|clean  |score
 -|-|-|-|-|-|-
-User-friendly|***|1|1|1|0|3
+interactive|***|1|1|1|0|3
 Affordable|0|***|1|1|0|2
 Portable|0|0|***|1|0|1
 Sturdy|0|0|0|***|0|0
