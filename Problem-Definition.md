@@ -62,20 +62,16 @@ Clean and hygienic|1|1|1|1|***|4
 ## Problem definition 1.1
  **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.**  
 ### List of constraints 
-* Cost around 4000
+* Cost around 4000 Rupees
 * Take minimum table space
 * Indoor type
 * Age group should be 20 to 30
 
 ## Problem definition 1.2
 **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.**
-### List of functions 
-* Interaction is a must
-* Should run on electricity
-* Should intend towards stress relieving only.
-* It should be good source of entertainment
+
 ## Problem definition 1.3
-**There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.**
+**There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 Rupees taking minimum table space.Made for the age group 20-30 it should be accessible in their cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.**
 
  
 
