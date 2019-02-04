@@ -261,6 +261,9 @@ Battery Holder:
 
 ![](https://cdn.sparkfun.com//assets/parts/3/7/7/00552-01.jpg)
 
+Stepper Motor:
+
+![](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563)
 
 
 # 1.Projects of Students from different colleges:
