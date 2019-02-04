@@ -1,22 +1,24 @@
 # PROBLEM DEFINITION
 ## Designers
-1. **Clients: Sanjeev kavale** 
-2. **Users**
+1. **Clients: Sanjeev kavale**
+2. **Designers: Ayaz(918),Deepthi(962),Aryan(946),Arpitha(909).**
+3.  **Users: IT Comapany**
 
 **Questions such as**|**This question helps designer to**| **Answers given by client** 
 -|-|-
 What is meaning of stress relieving according to you?|Establish client's objectives| It should give peace of mind relaxing mind as much as possible.
-Should it reduce mental stress or physical stress?|"|It should reduce mental stress
-What other features are expected?|"|Portable , attractive , aroma(good fragrance)and good entertainment 
+Should it reduce mental stress or physical stress?|Objective|It should reduce mental stress
+What other features are expected?|Objective|Portable , attractive , aroma(good fragrance)and good entertainment.
+How much time should each spin last?|Objective|3 to 4 hours.
 How much should it cost?|Constraints|Around 4000
-How much space should it cover?|"|It should take minimum table space.
-Should it be indoor or outdoor type?|"|Indoor type
-Age group it should focus on?|"|20-30
-Should it be automatic?|"|NO
+How much space should it cover?|Constraints|It should take minimum table space.
+Should it be indoor or outdoor type?|Constraints|Indoor type
+Age group it should focus on?|Constaraints|20-30
+Should it be automatic?|Constraints|NO
 Should it interact with client?|Function|Yes,interaction is a must.
-Should it be of voice command or manual command?|"|More convenient way to bring out best interaction between the machine and humans must be done
-Should it include learning and stress reliving or only stress relieving?|"|It should intend towards only stress relieving
-Should it run on battery or electricity|"|Electricity
+Should it be of voice command or manual command?|Function|More convenient way to bring out best interaction between the machine and humans must be done
+Should it include learning and stress reliving or only stress relieving?|Function|It should intend towards only stress relieving
+Should it run on battery or electricity|Function|Electricity
 
 
 
@@ -59,10 +61,18 @@ Clean and hygienic|1|1|1|1|***|4
 
 ## Problem definition 1.1
  **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.**  
+### List of constraints 
+* Cost around 4000
+* Take minimum table space
+* Indoor type
+* Age group should be 20 to 30
 
 ## Problem definition 1.2
 **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.**
-
+### List of functions 
+* Interaction is a must
+* Should run on electricity
+* Should intend towards stress relieving only.
 ## Problem definition 1.3
 **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma. It should cost around 4000 taking minimum table space.Made for the age group 20-30 it should be accessible in thier cabin itself and work on given respective stimuli.It should interact as much as possible with human and work on electricity.**
 
