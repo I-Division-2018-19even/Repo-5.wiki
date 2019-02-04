@@ -43,20 +43,20 @@ Sl.no|Objectives
 
 ## 1.2 Prioritize the identified design objectives 
 
-Objectives|User-friendly and sturdy|Affordable|Portable|Good capacity|clean and hygienic |score
+Objectives|User-friendly|Affordable|Portable|Sturdy|clean  |score
 -|-|-|-|-|-|-
-User-friendly and sturdy|***|1|1|1|0|3
+User-friendly|***|1|1|1|0|3
 Affordable|0|***|1|1|0|2
 Portable|0|0|***|1|0|1
-Good capacity|0|0|0|***|0|0
-Clean and hygienic|1|1|1|1|***|4
+Sturdy|0|0|0|***|0|0
+Clean|1|1|1|1|***|4
 
 ### Ranking
-1. Clean and hygiene
-2. User-friendly and sturdy
+1. Clean
+2. User-friendly
 3. Affordable
 4. Portable
-5. Good capacity
+5. Sturdy
 
 
 ## Problem definition 1.1
