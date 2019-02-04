@@ -207,9 +207,10 @@ A 12 V battery is being used which can be step downed to 5V for the use of the b
 
 
 
-**Components or Parts Used**|**Electronics part or Mechanical part**|**Link**
+**Components or Parts Used**|**Electronics part or Mechanical part**|**Description**|**Link**
 -|-|-
-Arduino mega|ELECTRONICS|A microcontroller board based on the ATmega2560 or 1280 chip. Both have different features and requirements. They are used according to their compatibility in different instruments.|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
+Arduino mega|ELECTRONICS|A microcontroller board based on the ATmega2560 or 1280 chip. Both have different features and requirements. They are used according to their compatibility in different instruments.|https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
 1 x Me Orion·1 x Me 130 DC Motor|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x 9g Micro Servo|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x Me RJ25 Adapter|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
@@ -217,10 +218,6 @@ Arduino mega|ELECTRONICS|A microcontroller board based on the ATmega2560 or 1280
 1 x DIY Mount Support|MECHAINICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x Battery Holder for (6)AA|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 2 x RJ25 cable-20cm|MECHANICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
-
-
-
-
 
 # 1.Projects of Students from different colleges:
 ![](https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg)
