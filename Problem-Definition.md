@@ -7,12 +7,12 @@
 **Questions such as**|**This question helps designer to**| **Answers given by client** 
 -|-|-
 What is meaning of stress relieving according to you?|Objectives| It should give peace of mind relaxing mind as much as possible.
+How much space should it cover?|Objective|It should take minimum table space.
 Should it reduce mental stress or physical stress?|Objective|It should reduce mental stress.
 What other features are expected?|Objective|Portable , attractive , aroma(good fragrance) etc
 How much time should each spin last?|Objective|3 to 4 hours.
 Should it interact with client?|Objective|Yes,interaction is a must.
 How much should it cost?|Constraints|Around 4000 rupees.
-How much space should it cover?|Constraints|It should take minimum table space.
 Should it be indoor or outdoor type?|Constraints|Indoor type.
 Age group it should focus on?|Constaraints|20-30 years.
 Should it run on battery or electricity|Constraints|Electricity
@@ -45,11 +45,10 @@ Sl.no|Objectives
 
 Objectives|Interactive|Affordable|Portable|Sturdy|Clean|score
 -|-|-|-|-|-|-
-Interactive|***|1|1|1|1|4
-Affordable|0|***|1|0|0|1
-Portable|0|1|***|1|0|2
-Sturdy|0|0|0|***|0|0
-Clean|0|1|1|1|***|3
+Interactive|***|1|1|1|4
+Affordable|0|***|1|0|1
+Portable|0|1|***|0|2
+Clean|0|1|1|***|3
 
 ### Ranking
 1. Interactive.
@@ -60,11 +59,10 @@ Clean|0|1|1|1|***|3
 
 
 ## Problem definition 1.1
- **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.** 
+ **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma and occupying minimum table space.** 
  
 ### List of constraints 
 * Cost around 4000 Rupees
-* Take minimum table space
 * Indoor type
 * Age group should be 20 to 30 years.
 
