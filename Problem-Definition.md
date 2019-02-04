@@ -25,14 +25,14 @@ Should it include learning and stress reliving or only stress relieving?|Functio
 
 Observations and from Lit.Survey|Requirements
 -|-
-Based on cost| It should be affordable and should cost equal or below 4000 rupees
-Usually bubbles have possibility to come in contact with human skin| Hence soap solution should be non-toxic
+Based on cost| It should be affordable and should cost equal or below 4000 rupees.
+Usually bubbles have possibility to come in contact with human skin| Hence soap solution should be non-toxic.
 The machine is being kept in office premises| hence should be portable and efficient.
-We are making the machine for working people of age 20-30|Hence should be user-friendly
-Based on its working(normally the motor working inside makes a lot of noise unfit for offices)|Using a low noise motor or building sound proof box
+We are making the machine for working people of age 20-30|Hence should be user-friendly.
+Based on its working(normally the motor working inside makes a lot of noise unfit for offices)|Using a low noise motor or building sound proof box.
 
 ## 1.1 Identifying client's objectives
-Sl.no|Objectives
+ Sl.no|Objectives
 -|-
 01|The machine must be portable,sturdy and attractive.
 02|The machine must be user friendly and interactive.
