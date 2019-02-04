@@ -61,8 +61,8 @@ Clean|0|1|1|***|2
  **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma and occupying minimum table space.** 
  
 ### List of constraints 
-* Cost around 4000 Rupees
-* Indoor type
+* Cost around 4000 Rupees.
+* Indoor type.
 * Age group should be 20 to 30 years.
 
 ## Problem definition 1.2
