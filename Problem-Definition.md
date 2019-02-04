@@ -6,7 +6,7 @@
 
 **Questions such as**|**This question helps designer to**| **Answers given by client** 
 -|-|-
-What is meaning of stress relieving according to you?|Objectives| It should give peace of mind relaxing mind as much as possible.
+What is meaning of stress relieving according to you?|Objectives| It should give peace of mind or relax mind as much as possible.
 How much space should it cover?|Objective|It should take minimum table space.
 Should it reduce mental stress or physical stress?|Objective|It should reduce mental stress.
 What other features are expected?|Objective|Portable , attractive , aroma(good fragrance) etc
