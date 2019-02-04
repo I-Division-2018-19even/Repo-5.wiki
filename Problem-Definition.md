@@ -14,7 +14,7 @@ How much should it cost?|Constraints|Around 4000
 How much space should it cover?|Constraints|It should take minimum table space.
 Should it be indoor or outdoor type?|Constraints|Indoor type
 Age group it should focus on?|Constaraints|20-30
-Should it be automatic?|Constraints|NO
+Should it be automatic?|Constraints| NO.But manual.
 Should it interact with client?|Function|Yes,interaction is a must.
 Should it be of voice command or manual command?|Function|More convenient way to bring out best interaction between the machine and humans must be done
 Should it include learning and stress reliving or only stress relieving?|Function|It should intend towards only stress relieving
