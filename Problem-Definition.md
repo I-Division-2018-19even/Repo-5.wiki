@@ -34,34 +34,34 @@ Based on its working(normally the motor working inside makes a lot of noise unfi
 ## 1.1 Identifying client's objectives
 Sl.no|Objectives
 -|-
-01|The machine must be portable and attractive.
-02|The machine must be user friendly and sturdy.
+01|The machine must be portable,sturdy and attractive.
+02|The machine must be user friendly .
 03|The machine must be affordable.
-04|The machine must have good capacity.
-05|The machine should environment friendly(non corrosive and durable).
-06|The machine should be least messy and max interactive.
-07|Should not make much noise with its working.
+04|The machine should environment friendly(non corrosive and durable).
+05|The machine should be least messy and max interactive.
+06|Should not make much noise with its working.
 
 ## 1.2 Prioritize the identified design objectives 
 
-Objectives|interactive|Affordable|Portable|Sturdy|clean  |score
+Objectives|Interactive|Affordable|Portable|Sturdy|Clean|score
 -|-|-|-|-|-|-
-interactive|***|1|1|1|0|3
-Affordable|0|***|1|1|0|2
-Portable|0|0|***|1|0|1
+Interactive|***|1|1|1|1|4
+Affordable|0|***|1|0|0|1
+Portable|0|1|***|1|0|2
 Sturdy|0|0|0|***|0|0
-Clean|1|1|1|1|***|4
+Clean|0|1|1|1|***|3
 
 ### Ranking
-1. Clean
-2. User-friendly
-3. Affordable
-4. Portable
-5. Sturdy
+1. Interactive.
+2. Clean.
+3. Portable.
+4. Affordable.
+5. Sturdy.
 
 
 ## Problem definition 1.1
- **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.**  
+ **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of thier employees. It should be portable,attractive with soothing aroma.** 
+ 
 ### List of constraints 
 * Cost around 4000 Rupees
 * Take minimum table space
