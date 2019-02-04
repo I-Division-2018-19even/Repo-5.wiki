@@ -9,15 +9,15 @@
 What is meaning of stress relieving according to you?|Objectives| It should give peace of mind or relax mind as much as possible.
 How much space should it cover?|Objective|It should take minimum table space.
 Should it reduce mental stress or physical stress?|Objective|It should reduce mental stress.
-What other features are expected?|Objective|Portable , attractive , aroma(good fragrance) etc
+What other features are expected?|Objective|Portable , attractive , aroma(good fragrance) etc.
 How much time should each spin last?|Objective|3 to 4 hours.
 Should it interact with client?|Objective|Yes,interaction is a must.
 How much should it cost?|Constraints|Around 4000 rupees.
 Should it be indoor or outdoor type?|Constraints|Indoor type.
 Age group it should focus on?|Constaraints|20-30 years.
-Should it run on battery or electricity|Constraints|Electricity
+Should it run on battery or electricity|Constraints|Electricity.
 Should it be automatic?|Constraints| NO.But manual.
-Should it be of voice command or manual command?|Function|More convenient way to bring out best interaction between the machine and humans must be done
+Should it be of voice command or manual command?|Function|More convenient way to bring out best interaction between the machine and humans must be done.
 Should it include learning and stress reliving or only stress relieving?|Function|It should intend towards stress relieving and entertainment.
 
 
