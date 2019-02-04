@@ -28,7 +28,7 @@ Observations and from Lit.Survey|Requirements
 Based on cost| It should be affordable and should cost equal or below 4000 rupees
 Usually bubbles have possibility to come in contact with human skin| Hence soap solution should be non-toxic
 The machine is being kept in office premises| hence should be portable and efficient.
-We are making the machine for working people of age 21-30|Hence should be user-friendly
+We are making the machine for working people of age 20-30|Hence should be user-friendly
 Based on its working(normally the motor working inside makes a lot of noise unfit for offices)|Using a low noise motor or building sound proof box
 
 ## 1.1 Identifying client's objectives
