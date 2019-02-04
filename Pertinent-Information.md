@@ -226,6 +226,7 @@ Me 130 DC Motor|ELECTRONICS|Me 130 DC Motor Pack is a funny package that comes w
 1 x DIY Mount Support|MECHAINICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 1 x Battery Holder for (6)AA|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
 2 x RJ25 cable-20cm|MECHANICAL|Compatible with Makeblock electronic modules. Length: 20cm. Sold in pack of 4.|https://store.makeblock.com/6p6c-rj25-cable-20cm-4-pack
+Stepper Motor|ELECTRONICS|Stepper motor is a specially designed DC motor that can be driven by giving excitation pulses to the phase windings. They cannot be driven by just connecting the positive and negative leads of the power supply.|https://embedjournal.com/stepper-motors-introduction-and-working-principle/
 
 Arduino Mega:
 
