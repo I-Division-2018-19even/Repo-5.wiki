@@ -35,7 +35,7 @@ Based on its working(normally the motor working inside makes a lot of noise unfi
 Sl.no|Objectives
 -|-
 01|The machine must be portable,sturdy and attractive.
-02|The machine must be user friendly .
+02|The machine must be user friendly and interactive.
 03|The machine must be affordable.
 04|The machine should environment friendly(non corrosive and durable).
 05|The machine should be least messy and max interactive.
