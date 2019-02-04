@@ -66,7 +66,7 @@ Clean|0|1|1|1|***|3
 * Cost around 4000 Rupees
 * Take minimum table space
 * Indoor type
-* Age group should be 20 to 30
+* Age group should be 20 to 30 years.
 
 ## Problem definition 1.2
 **There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 rupees taking minimum table space.Made for the age group of 20-30 years. It should be accessible in their cabin itself and work on given respective stimuli.**
