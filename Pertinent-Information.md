@@ -1,3 +1,5 @@
+# NEED STATEMENT
+**There is a need for an innovative useless machine as an entertainment source in a company workplace . Company management expects the machine to aid for stress relieving of their employees**
 # Useless Machine
 A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering "hack", or as an intellectual joke. Devices which have no function considered to be "useless machines".
 
