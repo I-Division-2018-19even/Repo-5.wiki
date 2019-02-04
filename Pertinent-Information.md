@@ -210,21 +210,13 @@ A 12 V battery is being used which can be step downed to 5V for the use of the b
 **Components or Parts Used**|**Electronics part or Mechanical part**|**Description**|**Link**
 -|-|-|-
 Arduino mega|ELECTRONICS|A microcontroller board based on the ATmega2560 or 1280 chip. Both have different features and requirements. They are used according to their compatibility in different instruments.|https://store.arduino.cc/usa/arduino-mega-2560-rev3
-
 1 x Me Orion·1|ELECTRONICS|Makeblock Orion is an easy-to-use mainboard based on Arduino Uno with improvements for education. It provides eight RJ25 ports to connect to all the other Me series modules with color-labels, can save you from horrible pin-wiring and help you focus on inventor amazing projects. Makeblock Orion supports most of programming software (Arduino/ Scratch/ AduBlock), and we offer the customized graphical programming software|https://store.makeblock.com/me-orion-base-on-arduino-uno
-
 Me 130 DC Motor|ELECTRONICS|Me 130 DC Motor Pack is a funny package that comes with a 130g DC motor with circuit board for easy-using and protecting the motor, four nylon studs for support, and a mini fan. You can put it all together to build a electric fan, kids would love it! And by adding some other Makeblock components, you can build funny projects such as cooling machine, smart fan, bluetooth control, bubble|https://www.makeblock.com/project/me-130-dc-motor
-
 1 x 9g Micro Servo|ELECTRONICS|Servos are controlled by sending them a pulse of variable width. The control wire is used to send this pulse. The parameters for this pulse are that it has a minimum pulse, a maximum pulse, and a repetition rate. Given the rotation constraints of the servo, neutral is defined to be the position where the servo has exactly the same amount of potential rotation in the clockwise direction as it does in the counter clockwise direction. It is important to note that different servos will have different constraints on their rotation but they all have a neutral position, and that position is always around 1.5 millisecond|https://www.servocity.com/how-does-a-servo-work
-
 1 x Me RJ25 Adapter|ELECTRONICS|Me RJ25 Adapter can convert 6P6C RJ25 connector to 2 common singnal connectors (which contains power interfaces and a signal interface). It can be used to connect modules from other manufacturers to Me series modules such as connecting temperture sensor to Me Baseboard, Me Micro Limit Switch to Me Baseboard.|https://store.makeblock.com/me-rj25-adapter
-
 1 x Paper Cup·1 x Plastic Ring|-|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
-
 1 x DIY Mount Support|MECHAINICAL|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
-
 1 x Battery Holder for (6)AA|ELECTRONICS|https://openlab.makeblock.com/topic/56e28b4f6ac42c1b332d50c4
-
 2 x RJ25 cable-20cm|MECHANICAL|Compatible with Makeblock electronic modules. Length: 20cm. Sold in pack of 4.|https://store.makeblock.com/6p6c-rj25-cable-20cm-4-pack
 
 # 1.Projects of Students from different colleges:
