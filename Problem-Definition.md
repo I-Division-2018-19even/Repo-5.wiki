@@ -37,9 +37,8 @@ Sl.no|Objectives
 01|The machine must be portable,sturdy and attractive.
 02|The machine must be user friendly and interactive.
 03|The machine must be affordable.
-04|The machine should environment friendly(non corrosive and durable).
-05|The machine should be least messy and max interactive.
-06|Should not make much noise with its working.
+04|The machine should be least messy and max interactive.
+05|Should not make much noise with its working.
 
 ## 1.2 Prioritize the identified design objectives 
 
