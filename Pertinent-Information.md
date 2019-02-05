@@ -242,40 +242,56 @@ Me 130 DC Motor|ELECTRONICS|Me 130 DC Motor Pack is a funny package that comes w
 2 x RJ25 cable-20cm|MECHANICAL|Compatible with Makeblock electronic modules. Length: 20cm. Sold in pack of 4.|https://store.makeblock.com/6p6c-rj25-cable-20cm-4-pack
 Stepper Motor|ELECTRONICS|Stepper motor is a specially designed DC motor that can be driven by giving excitation pulses to the phase windings. They cannot be driven by just connecting the positive and negative leads of the power supply.|https://embedjournal.com/stepper-motors-introduction-and-working-principle/
 
-**Arduino Mega**:
+### **Arduino Mega**:
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 **Fig.3.1**
-**Me Orion**:
+
+
+### **Me Orion**:
 
 ![](https://static.rapidonline.com/catalogueimages/product/s75-0722p01wl.jpg)
 **Fig.3.2**
-**DC motor**:
+
+
+### **DC motor**:
 
 ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 **Fig.3.3**
- **Micro servo**:
+ 
+
+### **Micro servo**:
 
 
 ![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/9/g/9g-micro-servo-motor-4-8v.png)
 **Fig.3.4**
-**Me RJ25 Adapter**:
+
+
+### **Me RJ25 Adapter**:
 
 ![](https://www.robotshop.com/media/catalog/product/cache/small_image/300x300/9df78eab33525d08d6e5fb8d27136e95/m/a/makeblock-me-rj25-adapter-v21.jpg)
 **Fig.3.5**
-**RJ25 Cable/RJ25 Cable**:
+
+
+### **RJ25 Cable/RJ25 Cable**:
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41VyL39o1-L._SY355_.jpg)
 **Fig.3.6**
-**Mount Support**: 
+
+
+### **Mount Support**: 
 
 ![](https://images-eu.ssl-images-amazon.com/images/I/41p1Kknmk1L._AC_SS350_.jpg)
 **Fig.3.7**
-**Battery Holder**:
+
+
+### **Battery Holder**:
 
 ![](https://cdn.sparkfun.com//assets/parts/3/7/7/00552-01.jpg)
 **Fig.3.8**
-**Stepper Motor**:
+
+
+### **Stepper Motor**:
 
 ![](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563)
 **Fig.3.9**
