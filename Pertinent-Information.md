@@ -15,9 +15,28 @@ The most well-known "useless machines" are those inspired by Marvin Minsky's des
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/UselessMachine.png)
 **Fig. 1**
 
+# **Some Direct solutions for stress relieving**
 
-# Bubble Machine
+## Buzz Magnets 
+
+![Buzz magnets](https://www.bing.com/images/search?view=detailV2&ccid=rdKAYF6C&id=A887EA2F79213F92CC4DB48E0C2799AE1F7BBAA3&thid=OIP.rdKAYF6CiIKvJuVZS-IvCwHaHa&mediaurl=https%3a%2f%2fwww.toys4boys.pl%2f20493-thickbox_default%2fspiewajace-magnesy.jpg&exph=800&expw=800&q=buzz+magnets&simid=608050029206965630&selectedIndex=12)
+
+Buzz magnets are two finely polished, high powered, oval shaped magnets. These super strong magnets are a ton of fun and you can do a lot of cool stunts with them. Toss each magnet into the air and they will create a buzzing sound as they connect.
+## Ball Balancing Machine
+![ball balancing machine](https://cdn.instructables.com/F5P/3Z01/IHWIPMXP/F5P3Z01IHWIPMXP.LARGE.jpg?auto=webp)
+It is a machine which balances a round object like balls on a flat surface. The surface is tilted by servo motors to move a ball based on video feedback using processing and Arduino.
+
+## Squishy stress toy
+Relieve Tension, Stress. Home, Travel and Office Use. Fun for Kids and Adults (Squishy) Relieve Built-Up Stress – These cute anti-stress balls let you squeeze, pull and squish them in your hands to help reduce stress, increase calm reduce tension and focus issues.
+![squishy stress ball](https://www.bing.com/images/search?view=detailV2&ccid=4TQ7tOxO&id=195D3C069E3D733AE43B211D3EEC9035AC5BBF39&thid=OIP.4TQ7tOxOh0XITovBYjvSaQHaHa&mediaurl=http%3a%2f%2fi.ebayimg.com%2fimages%2fi%2f331568109079-0-1%2fs-l1000.jpg&exph=500&expw=500&q=squishy+stress+toy&simid=607999335692435674&selectedIndex=23)
+
+## Leave Me Alone Box built 
+ Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.
+![Leave me alone box](https://www.bing.com/images/search?view=detailV2&id=8DEE81C594913C3CA02DD4494071DE8B97DBCEEC&thid=OIP.TmAdKanOQfOny46j_Qv6xgHaHa&exph=1001&expw=1001&q=leave+me+alone+box+image&selectedindex=75&ajaxhist=0&vt=0&eim=1,6)
+
+## Bubble Machine
 The Bubble Machine is a placed novelty mechanism that produces colorful bubble effects. It produces bubbles continuously once placed. It can be activated and deactivated via wire, but is always on by default when first placed. The bubbles are purely visual, have no functional effect, and can be produced infinitely at no cost. 
+
 ## Existing Products 
 ### 1. Switch Adapted Bubble Machine
 
@@ -226,44 +245,45 @@ Stepper Motor|ELECTRONICS|Stepper motor is a specially designed DC motor that ca
 **Arduino Mega**:
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
-
-**Me Orion:**
+**Fig.3.1**
+**Me Orion**:
 
 ![](https://static.rapidonline.com/catalogueimages/product/s75-0722p01wl.jpg)
-
-** DC motor**:
+**Fig.3.2**
+**DC motor**:
 
 ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
-
+**Fig.3.3**
  **Micro servo**:
 
 
 ![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/9/g/9g-micro-servo-motor-4-8v.png)
-
+**Fig.3.4**
 **Me RJ25 Adapter**:
 
 ![](https://www.robotshop.com/media/catalog/product/cache/small_image/300x300/9df78eab33525d08d6e5fb8d27136e95/m/a/makeblock-me-rj25-adapter-v21.jpg)
-
+**Fig.3.5**
 **RJ25 Cable/RJ25 Cable**:
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41VyL39o1-L._SY355_.jpg)
-
+**Fig.3.6**
 **Mount Support**: 
 
 ![](https://images-eu.ssl-images-amazon.com/images/I/41p1Kknmk1L._AC_SS350_.jpg)
-
+**Fig.3.7**
 **Battery Holder**:
 
 ![](https://cdn.sparkfun.com//assets/parts/3/7/7/00552-01.jpg)
-
+**Fig.3.8**
 **Stepper Motor**:
 
 ![](https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563)
-
+**Fig.3.9**
 
 # 1.Projects of Students from different colleges:
 ![](https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg)
 
+**Fig.4.1**
 
 ### MATERIALS USED IN THE MACHINE:
 
@@ -291,12 +311,12 @@ Stepper Motor|ELECTRONICS|Stepper motor is a specially designed DC motor that ca
 
 * Power : Any power source for the blower and the spinner
 
-# ***Automatic Durable Bubble Blower:***
+# **Automatic Durable Bubble Blower:**
 
 
 The main components of a simple/automatic bubble machine are:
 ![](https://tse1.mm.bing.net/th?id=OIP.ZkhKVyJ77ImngEPLkglD0QAAAA&pid=15.1&P=0&w=300&h=300)
-
+**Fig.4.2**
 
 * Plastic box/container
 
@@ -312,8 +332,11 @@ The main components of a simple/automatic bubble machine are:
 
 * Baking powder
 
-Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
 ![](http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg)
+**Fig.4.3**
+
+
+Every kind of (market)bubble making machine has different components and mechanism. The basic or genereal components of a market made developed bubble making machine are:
 
 * a. Metal base
 * b. Body:   
@@ -358,3 +381,15 @@ Arduino mega|600/- to 700/-
 * Fig. 2.8 https://hackaday.com/2016/07/30/arduino-absentmindedly-blows-bubbles/
 * Fig. 2.9 https://www.instructables.com/id/SOAP-BUBBLE-MACHINE-ARDUINO-OVERVIEW/
 * Fig. 2.11 https://www.gadgetronicx.com/diy-bubble-machine/
+* Fig. 3.1 https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg
+* Fig. 3.2 https://static.rapidonline.com/catalogueimages/product/s75-0722p01wl.jpg
+* Fig. 3.3 https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg
+* Fig. 3.4 https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/9/g/9g-micro-servo-motor-4-8v.png
+* Fig. 3.5 https://www.robotshop.com/media/catalog/product/cache/small_image/300x300/9df78eab33525d08d6e5fb8d27136e95/m/a/makeblock-me-rj25-adapter-v21.jpg
+* Fig. 3.6 https://images-na.ssl-images-amazon.com/images/I/41VyL39o1-L._SY355_.jpg
+* Fig. 3.7 https://images-eu.ssl-images-amazon.com/images/I/41p1Kknmk1L._AC_SS350_.jpg
+* Fig .3.8 https://cdn.sparkfun.com//assets/parts/3/7/7/00552-01.jpg
+* Fig. 3.9 https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
+* Fig. 4.1 https://i.ytimg.com/vi/UfyaMfafz3Q/maxresdefault.jpg
+* Fig. 4.2 https://tse1.mm.bing.net/th?id=OIP.ZkhKVyJ77ImngEPLkglD0QAAAA&pid=15.1&P=0&w=300&h=300
+* Fig. 4.3 http://www.lmqevents.com/wp-content/uploads/2017/01/lmq-events-buble-machinejpg.jpg
