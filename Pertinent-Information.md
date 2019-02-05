@@ -15,11 +15,6 @@ The most well-known "useless machines" are those inspired by Marvin Minsky's des
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/UselessMachine.png)
 **Fig. 1**
 
-**Need Statement**:
-
-There is a need for an innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of their employees.
-
-
 
 # Bubble Machine
 The Bubble Machine is a placed novelty mechanism that produces colorful bubble effects. It produces bubbles continuously once placed. It can be activated and deactivated via wire, but is always on by default when first placed. The bubbles are purely visual, have no functional effect, and can be produced infinitely at no cost. 
