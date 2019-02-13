@@ -1,8 +1,7 @@
 # BLACK BOX REPRESENTATION
 
-**ELECTRICAL ENERGY>>>>>>>MECHANICAL ENERGY**
-**LIQUID SOLUTION>>>>>>>BUBBLES+AROMA**
-**WIRELESS SIGNAL>>>>>>>LIGHT**
+![screenshot 3](https://user-images.githubusercontent.com/46937767/52684204-6ab89a80-2f6b-11e9-976b-5232d5b3d146.jpg)
+
 
 
 
