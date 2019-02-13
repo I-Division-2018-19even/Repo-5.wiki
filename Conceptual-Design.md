@@ -4,6 +4,8 @@
 **LIQUID SOLUTION>>>>>>>BUBBLES+AROMA**
 **WIRELESS SIGNAL>>>>>>>LIGHT**
 
+![5e2c9d25-f1e2-4e1e-a407-2a9d4feaf327](https://user-images.githubusercontent.com/46937767/52683224-31caf680-2f68-11e9-9c69-ea86002f75db.jpg)
+
 # LIST OF MAIN FUNCTIONS OF THE SYSTEM:
 
 * Converts electrical energy to mechanical energy.
@@ -12,6 +14,8 @@
 * DC motor turns on the arm(handler) and the arm inputs signal.
 * Then air blower comes into action when it inputs signal.
 * Then it starts blowing air.
+
+![88ede360-e362-4f12-a006-1f44ea33751e](https://user-images.githubusercontent.com/46937767/52683310-6dfe5700-2f68-11e9-9947-77863dbd7a6e.jpg)
 
 # USER INTERACTION- SYSTEM BEHAVIOR:
 
@@ -36,6 +40,10 @@ Types of solution|clean soap and glycerin solution|glycerin and light corn syrup
 Quantity produced|Less quantity|average quantity|high quantity|
 Motor Types|12V centrifugal server motor|15V centrifugal server motor|25V motor(high voltage)|
 Indication|LED|buzzer|display|beep sound
+
+
+
+
 
 
 
