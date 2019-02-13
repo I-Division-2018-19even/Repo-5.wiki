@@ -1,7 +1,6 @@
 # BLACK BOX REPRESENTATION
 
-![capture](https://user-images.githubusercontent.com/46937767/52684373-0ba75580-2f6c-11e9-8ba8-78ceb3982cbd.JPG)
-
+![screenshot 5](https://user-images.githubusercontent.com/46929816/52684894-c97f1380-2f6d-11e9-8f96-49c43f628976.png)
 
 
 
