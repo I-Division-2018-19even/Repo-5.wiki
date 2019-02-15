@@ -1,3 +1,5 @@
+# **Problem definition 1.3**
+**There is a need for an innovative useless machine as an entertainment source in a company workplace.Company management expects the machine to aid for stress relieving(mainly mental stress) of their employees. It should be portable,attractive with soothing aroma. It should cost around 4000 Rupees taking minimum table space.Made for the age group of 20-30 years it should be accessible in their cabin itself and work on given respective stimuli. It should interact as much as possible with human and work on electricity.It should not create much mess and noise.**
 # BLACK BOX REPRESENTATION
 
 ![screenshot 5](https://user-images.githubusercontent.com/46929816/52684894-c97f1380-2f6d-11e9-8f96-49c43f628976.png)
