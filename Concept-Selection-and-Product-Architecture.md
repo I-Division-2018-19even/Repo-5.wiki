@@ -97,7 +97,7 @@ Design Idea No.|Objective|Score Given|Justification
 
 # INTERACTION DETAILS::
 
-1.Input Controlling unit(SUBSYSTEM 1)
+**1.Input Controlling unit(SUBSYSTEM 1)**
 
 1|Subsystem 2|Subsystem 3|Subsystem 4
 -|-|-|-
@@ -114,7 +114,7 @@ CONTROLLING INPUT UNIT TO STORAGE UNIT (ENERGY) : CONTROLLING INPUT UNIT supplie
 
  CONTROLLING INPUT UNIT TO MOBILITY UNIT (ENERGY) : CONTROLLING INPUT UNIT supplies energy to MOBILITY unit to perform MOBILE actions.
 
-2.RECEIVING/DETECTING SIGNAL UNIT(SUBSYSTEM 2)
+**2.RECEIVING/DETECTING SIGNAL UNIT(SUBSYSTEM 2)**
 
 1|Subsystem 2|Subsystem 3|Subsystem 4
 -|-|-|-
@@ -133,7 +133,7 @@ RECEIVING/DETECTING UNIT to STORAGE UNIT ( MOBILITY ): In order to move the arm(
 
 RECEIVING/DETECTING UNIT to Mobility unit(Spatial): When the signal is received and the arm starts to move then there is a certain degree of freedom available for the arm to possess.
 
-3.Storage Unit
+**3.Storage Unit**
 
 1|Subsystem 2|Subsystem 3|Subsystem 4
 -|-|-|-
@@ -155,7 +155,7 @@ Storage Unit to Receiving/Detecting Unit(Spatial) :  A part of receiving & detec
 
 
 
-4.Mobility unit:
+**4.Mobility unit:**
 
 1|Subsystem 2|Subsystem 3|Subsystem 4
 -|-|-|-
