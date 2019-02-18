@@ -14,18 +14,18 @@ Portability|6|Datum|+|
 Cost|5|Datum|+|
 Aesthetic|5|Datum|+|
 Efficiency|8|Datum|++|
-+Score|
++Score|0|32|
 -Score|
 Total|
 ### The Best Concept Selected is ** **
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
 -|-|-|-
- ||Ease of Use|0|
- ||Portability|0|
-1|Cost|0|
-||Aesthetic|0|
-||Efficiency|0|
+ ||Ease of Use|0|Datum|
+ ||Portability|0|Datum|
+1|Cost|0|Datum|
+||Aesthetic|0|Datum|
+||Efficiency|0|Datum|
 ||
 ||Ease of Use|0|
 ||Portability|6|
