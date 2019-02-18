@@ -71,7 +71,8 @@ Design Idea No.|Objective|Score Given|Justification
 # Selected Design
 # CLUSTERING SUB SYSTEMS
 
-![subs](https://user-images.githubusercontent.com/46948347/52943190-9801b000-3392-11e9-8e1c-85e94d70366d.jpg)
+![subbs](https://user-images.githubusercontent.com/46948347/52944559-aef5d180-3395-11e9-8e81-cea994879730.PNG)
+
 
 
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
