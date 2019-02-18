@@ -13,12 +13,12 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
 Ease of use|8|Datum|0|-|+
 Portability|6|Datum|+|--|+
-Cost|5|Datum|+|0|-
-Aesthetic|5|Datum|+|-|++
-Efficiency|8|Datum|++|+|++
-+Score|32|0|27|13|40
--Score|0|0|0|-20|-5
-Total|32|0|19|-7|35
+Cost|5|Datum|+|0|--
+Aesthetic|5|Datum|+|-|+
+Efficiency|8|Datum|++|+|+
++Score|32|0|27|13|27
+-Score|0|0|0|-20|-10
+Total|32|0|19|-7|17
 ### The Best Concept Selected is Design 4
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
@@ -42,10 +42,10 @@ Design Idea No.|Objective|Score Given|Justification
 ||Efficiency|8|Using multiple arms produces more bubbles
 ||
 ||Ease of Use|8|Controlling with phone app is more user friendly
-||Portability|8|More compact
-4|Cost|-5|Costing less
-||Aesthetic|10|Has a better robotic design
-||Efficiency|16|Power used is more
+||Portability|6|More compact
+4|Cost|-10|Costing More
+||Aesthetic|5|Has a better robotic design
+||Efficiency|8|Power used is more
 
 # Selected Design
 ## Design 2
