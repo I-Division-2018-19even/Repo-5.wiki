@@ -54,7 +54,7 @@ Design Idea No.|Objective|Score Given|Justification
 ||Portability|6|Easily carriable
 2|Cost|5|Materials cost less
 ||Aesthetic|5|Looks systematic
-||Efficiency|16|Produces more bubbles
+||Efficiency|8|Produces more bubbles
 ||
 ||Ease of Use|-8|More manual force is required
 ||Portability|-12|Carrying it is difficult
