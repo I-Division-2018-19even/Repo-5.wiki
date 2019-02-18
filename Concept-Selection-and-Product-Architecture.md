@@ -49,3 +49,91 @@ Design Idea No.|Objective|Score Given|Justification
 # CLUSTERING SUB SYSTEMS
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
+Identified Subsystem Unit:
+
+1.Input Controlling unit
+
+2.Receiving/Detecting Unit
+ 
+3.Storage Unit
+
+4.Mobility unit
+
+#INTERACTION DETAILS::
+
+1.Input Controlling unit(SUBSYSTEM 1)
+
+1|Subsystem 2|Subsystem 3|Subsystem 4
+-|-|-|-
+Energy interaction|1|1|1|
+Data Interaction|0|0|0|
+Material Interaction|0|0|0|
+Spatial Interaction|0|0|0|
+
+ ***JUSTIFICATION***
+
+CONTROLLING INPUT UNIT to RECEIVING/DETECTING UNIT (ENERGY) : There is flow of energy from power supply unit to the Receiving and Detecting unit.
+
+CONTROLLING INPUT UNIT TO STORAGE UNIT (ENERGY) : CONTROLLING INPUT UNIT supplies energy to storage unit to perform storage functions.
+
+ CONTROLLING INPUT UNIT TO MOBILITY UNIT (ENERGY) : CONTROLLING INPUT UNIT supplies energy to MOBILITY unit to perform MOBILE actions.
+
+2.RECEIVING/DETECTING SIGNAL UNIT(SUBSYSTEM 2)
+
+1|Subsystem 2|Subsystem 3|Subsystem 4
+-|-|-|-
+Energy interaction|1|0|0|
+Data Interaction|0|0|1|
+Material Interaction|0|0|0|
+Spatial Interaction|0|0|1|
+
+
+ ***JUSTIFICATION***
+
+RECEIVING/DETECTING UNIT to  CONTROLLING INPUT UNIT ( ENERGY ) : Receiving and detecting unit receives energy from the  CONTROLLING INPUT UNIT. Only after receiving signals it inputs some work and performs the functions.
+
+RECEIVING/DETECTING UNIT to STORAGE UNIT ( MOBILITY ): In order to move the arm(s) the signal needs to be delivered to the arm through the RECEIVING AND DETECTING UNIT.
+
+
+RECEIVING/DETECTING UNIT to Mobility unit(Spatial): When the signal is received and the arm starts to move then there is a certain degree of freedom available for the arm to possess.
+
+3.Storage Unit
+
+1|Subsystem 2|Subsystem 3|Subsystem 4
+-|-|-|-
+Energy interaction|1|0|0|
+Data Interaction|0|1|1|
+Material Interaction|0|0|0|
+Spatial Interaction|0|1|0|
+
+ ***JUSTIFICATION***
+
+
+ STORAGE UNIT CONTROLLING INPUT UNIT TO (ENERGY) : CONTROLLING INPUT UNIT supplies energy to storage unit to perform storage functions.
+
+Storage Unit to RECEIVING/DETECTING UNIT(Data): As it is important for the storage unit to process its task it need to input signal from the receiving and detecting unit.
+
+Storage Unit to Mobility Unit(Data): Since there needs to be some flow if information from storage unit so as to process the further steps so data interaction occurs.
+
+Storage Unit to Receiving/Detecting Unit(Spatial) :  A part of receiving & detecting unit is connected to the storage unit in order to detect the liquid solution.
+
+
+
+4.Mobility unit:
+
+1|Subsystem 2|Subsystem 3|Subsystem 4
+-|-|-|-
+Energy interaction|1|0|0|
+Data Interaction|0|1|1|
+Material Interaction|0|0|0|
+Spatial Interaction|0|1|0|
+
+ ***JUSTIFICATION***
+
+  Mobility unit to CONTROLLING INPUT UNIT  (ENERGY) : CONTROLLING INPUT UNIT supplies energy to storage unit to perform the mobile functions.
+
+  Mobility unit to RECEIVING/DETECTING UNIT(Data): It is important for the  RECEIVING/DETECTING UNIT  to do send input signal to the mobility unit.
+
+Mobility Unit to Storage Unit(Data): Since there needs to be some flow if information from storage unit so as to process the mobile functions data interaction is involved. 
+
+Mobility Unit to Storage Unit  (Spatial) :  A part of mobility is connected to the storage unit in order to transfer the solution to the liquid solution through the arm.
