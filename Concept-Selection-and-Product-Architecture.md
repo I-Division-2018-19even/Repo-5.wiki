@@ -7,17 +7,20 @@ Design 1
 Design 2
 
 
-![1](https://user-images.githubusercontent.com/46948347/52942233-9df69180-3390-11e9-9f3b-f7c486f684a9.jpg)
+
+![2](https://user-images.githubusercontent.com/46948347/52942898-ee222380-3391-11e9-8475-e333b19008b8.jpg)
+
+
 
 Design 3
 
 
-![2](https://user-images.githubusercontent.com/46948347/52942272-afd83480-3390-11e9-982c-b242e23b49aa.jpg)
+![3](https://user-images.githubusercontent.com/46948347/52942931-fda16c80-3391-11e9-833b-3f361f502530.jpg)
 
 Design 4
 
 
-![4](https://user-images.githubusercontent.com/46948347/52942288-ba92c980-3390-11e9-8179-aeadd225702e.jpg)
+![4](https://user-images.githubusercontent.com/46948347/52942953-08f49800-3392-11e9-86e3-2edda6d03789.jpg)
 
 Objectives|Weightage
 -|-
