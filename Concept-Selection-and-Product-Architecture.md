@@ -14,10 +14,10 @@ Portability|6|Datum|+|--|+
 Cost|5|Datum|+|0|-
 Aesthetic|5|Datum|+|-|++
 Efficiency|8|Datum|++|+|0
-+Score|32|0|32|13|22
++Score|32|0|32|13|35
 -Score|0|0|0|-20|-5
-Total|32|0|32|-7|19
-### The Best Concept Selected is 
+Total|32|0|32|-7|30
+### The Best Concept Selected is Design 4
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
 -|-|-|-
@@ -33,9 +33,9 @@ Design Idea No.|Objective|Score Given|Justification
 ||Aesthetic|5|Looks systematic
 ||Efficiency|16|Produces more bubbles
 ||
-||Ease of Use|-8|More manual force
+||Ease of Use|-8|More manual force is required
 ||Portability|-12|
-3|Cost|0|
+3|Cost|0|Cost is same
 ||Aesthetic|-5|
 ||Efficiency|8|Using multiple arms produces more bubbles
 ||
@@ -43,7 +43,7 @@ Design Idea No.|Objective|Score Given|Justification
 ||Portability|8|More compact
 4|Cost|-5|Costing less
 ||Aesthetic|10|Has a better robotic design
-||Efficiency|16|Power used is same
+||Efficiency|16|Power used is more
 
 # Selected Design
 # CLUSTERING SUB SYSTEMS
