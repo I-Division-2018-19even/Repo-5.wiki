@@ -71,7 +71,8 @@ Design Idea No.|Objective|Score Given|Justification
 # Selected Design
 # CLUSTERING SUB SYSTEMS
 
-![sub](https://user-images.githubusercontent.com/46948347/52942356-dd24e280-3390-11e9-8782-0acce7a0b20e.jpg)
+![sub](https://user-images.githubusercontent.com/46948347/52943110-638df400-3392-11e9-83e6-cf2935de5d87.jpg)
+
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
 Identified Subsystem Unit:
