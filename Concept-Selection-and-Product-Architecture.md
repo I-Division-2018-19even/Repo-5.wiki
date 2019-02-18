@@ -1,22 +1,22 @@
 # Prioritized Objectives
-Design 1
+**Design 1**
 
 
 ![1](https://user-images.githubusercontent.com/46948347/52944913-95a15500-3396-11e9-999e-9897a8bfe241.PNG)
 
-Design 2
+**Design 2**
 
 ![2](https://user-images.githubusercontent.com/46948347/52944640-e6fd1480-3395-11e9-8ee2-0ec981985d26.PNG)
 
 
 
 
-Design 3
+**Design 3**
 
 
 ![3](https://user-images.githubusercontent.com/46948347/52942931-fda16c80-3391-11e9-833b-3f361f502530.jpg)
 
-Design 4
+**Design 4**
 
 
 ![4](https://user-images.githubusercontent.com/46948347/52944721-1b70d080-3396-11e9-8228-5847df7c5fd4.PNG)
@@ -77,7 +77,7 @@ Design Idea No.|Objective|Score Given|Justification
 
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
-Identified Subsystem Unit:
+**Identified Subsystem Unit:**
 
 1.Input Controlling unit
 
