@@ -1,4 +1,17 @@
 # Prioritized Objectives
+Design 1
+![1 1](https://user-images.githubusercontent.com/46948347/52942166-79021e80-3390-11e9-8ccd-3f441c772e0b.jpg)
+
+Design 2
+![1](https://user-images.githubusercontent.com/46948347/52942233-9df69180-3390-11e9-9f3b-f7c486f684a9.jpg)
+
+Design 3
+![2](https://user-images.githubusercontent.com/46948347/52942272-afd83480-3390-11e9-982c-b242e23b49aa.jpg)
+
+Design 4
+
+![4](https://user-images.githubusercontent.com/46948347/52942288-ba92c980-3390-11e9-8179-aeadd225702e.jpg)
+
 Objectives|Weightage
 -|-
 Ease of use|8 
@@ -47,6 +60,8 @@ Design Idea No.|Objective|Score Given|Justification
 
 # Selected Design
 # CLUSTERING SUB SYSTEMS
+
+![sub](https://user-images.githubusercontent.com/46948347/52942356-dd24e280-3390-11e9-8782-0acce7a0b20e.jpg)
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
 Identified Subsystem Unit:
