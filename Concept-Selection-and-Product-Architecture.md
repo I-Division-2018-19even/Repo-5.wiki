@@ -6,9 +6,8 @@ Design 1
 
 Design 2
 
-![design 2](https://user-images.githubusercontent.com/46929816/52944263-0e071680-3395-11e9-8a39-c9f8e6fedd38.jpg)
+![2](https://user-images.githubusercontent.com/46948347/52944640-e6fd1480-3395-11e9-8ee2-0ec981985d26.PNG)
 
-![2](https://user-images.githubusercontent.com/46948347/52942898-ee222380-3391-11e9-8475-e333b19008b8.jpg)
 
 
 
