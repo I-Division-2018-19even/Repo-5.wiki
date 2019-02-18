@@ -9,15 +9,15 @@ Efficiency|8
 # PUGH Chart 
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
-Ease of use|8|Datum|0|
-Portability|6|Datum|+|
-Cost|5|Datum|+|
-Aesthetic|5|Datum|+|
-Efficiency|8|Datum|++|
-+Score|0|32|
--Score|
-Total|
-### The Best Concept Selected is ** **
+Ease of use|8|Datum|0|-|+
+Portability|6|Datum|+|--|+
+Cost|5|Datum|+|0|-
+Aesthetic|5|Datum|+|-|++
+Efficiency|8|Datum|++|+|0
++Score|32|0|32|0|19
+-Score|0|0|0|-7|0
+Total|32|
+### The Best Concept Selected is 
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
 -|-|-|-
@@ -27,23 +27,23 @@ Design Idea No.|Objective|Score Given|Justification
 ||Aesthetic|0|Datum
 ||Efficiency|0|Datum
 ||
-||Ease of Use|0|
-||Portability|6|
-2|Cost|5|
-||Aesthetic|5|
-||Efficiency|16|
+||Ease of Use|0|Using ease at same level
+||Portability|6|Easily carriable
+2|Cost|5|Materials cost less
+||Aesthetic|5|Looks systematic
+||Efficiency|16|Produces more bubbles
 ||
 ||Ease of Use|0|
 ||Portability||
 3|Cost||
 ||Aesthetic||
-||Efficiency||
+||Efficiency||Using multiple arms produces more bubbles
 ||
-||Ease of Use||
-||Portability||
-4|Cost||
-||Aesthetic||
-||Efficiency||
+||Ease of Use||Controlling with phone is more user friendly
+||Portability||More compact
+4|Cost||Costing less
+||Aesthetic||Has a better robotic design
+||Efficiency||Power used is same
 
 # Selected Design
 # CLUSTERING SUB SYSTEMS
