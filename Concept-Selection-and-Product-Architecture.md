@@ -17,7 +17,7 @@ Efficiency|8|Datum|++|
 +Score|
 -Score|
 Total|
-The Best Concept Selected is ** **
+### The Best Concept Selected is ** **
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
 -|-|-|-
@@ -29,23 +29,23 @@ Design Idea No.|Objective|Score Given|Justification
 ||
 ||Ease of Use|0|
 ||Portability|6|
-2||Cost|5|
+2|Cost|5|
 ||Aesthetic|5|
 ||Efficiency|16|
 ||
 ||Ease of Use|0|
 ||Portability||
-3||Cost||
+3|Cost||
 ||Aesthetic||
 ||Efficiency||
 ||
 ||Ease of Use||
 ||Portability||
-4||Cost||
+4|Cost||
 ||Aesthetic||
 ||Efficiency||
 
 # Selected Design
-#CLUSTERING SUB SYSTEMS
+# CLUSTERING SUB SYSTEMS
 ![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
