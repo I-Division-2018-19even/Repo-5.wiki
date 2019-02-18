@@ -48,6 +48,10 @@ Design Idea No.|Objective|Score Given|Justification
 ||Efficiency|16|Power used is more
 
 # Selected Design
+## Design 2
+
+![2](https://user-images.githubusercontent.com/46948347/52944640-e6fd1480-3395-11e9-8ee2-0ec981985d26.PNG)
+
 # CLUSTERING SUB SYSTEMS
 
 ![subbs](https://user-images.githubusercontent.com/46948347/52944559-aef5d180-3395-11e9-8e81-cea994879730.PNG)
