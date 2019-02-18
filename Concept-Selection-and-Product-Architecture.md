@@ -2,7 +2,7 @@
 Design 1
 
 
-![1 1](https://user-images.githubusercontent.com/46948347/52942166-79021e80-3390-11e9-8ccd-3f441c772e0b.jpg)
+![1](https://user-images.githubusercontent.com/46948347/52944913-95a15500-3396-11e9-999e-9897a8bfe241.PNG)
 
 Design 2
 
