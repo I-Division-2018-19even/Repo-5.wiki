@@ -14,8 +14,8 @@ Portability|6|Datum|+|--|+
 Cost|5|Datum|+|0|-
 Aesthetic|5|Datum|+|-|++
 Efficiency|8|Datum|++|+|0
-+Score|32|0|32|0|19
--Score|0|0|0|-7|0
++Score|32|0|32|13|19
+-Score|0|0|0|-20|0
 Total|32|
 ### The Best Concept Selected is 
 # Justification Of PUGH Chart 
