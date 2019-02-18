@@ -19,7 +19,8 @@ Design 3
 Design 4
 
 
-![4](https://user-images.githubusercontent.com/46948347/52942953-08f49800-3392-11e9-86e3-2edda6d03789.jpg)
+![4](https://user-images.githubusercontent.com/46948347/52944721-1b70d080-3396-11e9-8228-5847df7c5fd4.PNG)
+
 
 Objectives|Weightage
 -|-
@@ -86,7 +87,15 @@ Identified Subsystem Unit:
 
 4.Mobility unit
 
-#INTERACTION DETAILS::
+
+
+
+# Component Hierarchy
+
+![88](https://user-images.githubusercontent.com/46948347/52944777-3ba08f80-3396-11e9-91dc-6ec36166ba40.jpg)
+
+
+# INTERACTION DETAILS::
 
 1.Input Controlling unit(SUBSYSTEM 1)
 
