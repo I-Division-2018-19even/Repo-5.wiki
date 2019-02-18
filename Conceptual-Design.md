@@ -46,6 +46,31 @@ Quantity produced|Less quantity|average quantity|high quantity|
 Motor Types|12V centrifugal server motor|15V centrifugal server motor|25V motor(high voltage)|
 Indication|LED|buzzer|display|beep sound
 
+# Conceptual Design
+
+**Design 1**
+
+
+![1](https://user-images.githubusercontent.com/46948347/52944913-95a15500-3396-11e9-999e-9897a8bfe241.PNG)
+
+**Design 2**
+
+![2](https://user-images.githubusercontent.com/46948347/52944640-e6fd1480-3395-11e9-8ee2-0ec981985d26.PNG)
+
+
+
+
+**Design 3**
+
+
+![3](https://user-images.githubusercontent.com/46948347/52942931-fda16c80-3391-11e9-833b-3f361f502530.jpg)
+
+**Design 4**
+
+
+![4](https://user-images.githubusercontent.com/46948347/52944721-1b70d080-3396-11e9-8228-5847df7c5fd4.PNG)
+
+
 
 
 
