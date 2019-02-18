@@ -1,14 +1,21 @@
 # Prioritized Objectives
 Design 1
+
+
 ![1 1](https://user-images.githubusercontent.com/46948347/52942166-79021e80-3390-11e9-8ccd-3f441c772e0b.jpg)
 
 Design 2
+
+
 ![1](https://user-images.githubusercontent.com/46948347/52942233-9df69180-3390-11e9-9f3b-f7c486f684a9.jpg)
 
 Design 3
+
+
 ![2](https://user-images.githubusercontent.com/46948347/52942272-afd83480-3390-11e9-982c-b242e23b49aa.jpg)
 
 Design 4
+
 
 ![4](https://user-images.githubusercontent.com/46948347/52942288-ba92c980-3390-11e9-8179-aeadd225702e.jpg)
 
