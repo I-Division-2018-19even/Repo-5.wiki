@@ -21,11 +21,11 @@ Total|
 # Justification Of PUGH Chart 
 Design Idea No.|Objective|Score Given|Justification
 -|-|-|-
- ||Ease of Use|0|Datum|
- ||Portability|0|Datum|
-1|Cost|0|Datum|
-||Aesthetic|0|Datum|
-||Efficiency|0|Datum|
+ ||Ease of Use|0|Datum
+ ||Portability|0|Datum
+1|Cost|0|Datum
+||Aesthetic|0|Datum
+||Efficiency|0|Datum
 ||
 ||Ease of Use|0|
 ||Portability|6|
