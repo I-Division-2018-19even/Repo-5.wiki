@@ -26,9 +26,9 @@
 3|Liquid Solution|>Inputs liquid solution. >Arm(handler) processes input. >Arm reaches the desired spot where air blower is present.
 4|Air Blower|*Receives the input signal. *Turns on. *When reaches the desired spot bubble formation takes place.  
 
-
+# Functional Tree
 ![88ede360-e362-4f12-a006-1f44ea33751e](https://user-images.githubusercontent.com/46937767/52683310-6dfe5700-2f68-11e9-9947-77863dbd7a6e.jpg)
-
+# Glass Box
 ![5e2c9d25-f1e2-4e1e-a407-2a9d4feaf327](https://user-images.githubusercontent.com/46937767/52683224-31caf680-2f68-11e9-9c69-ea86002f75db.jpg)
             
 # MORPHOLOGICAL CHART:
