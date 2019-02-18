@@ -46,5 +46,6 @@ Design Idea No.|Objective|Score Given|Justification
 ||Efficiency||
 
 # Selected Design
-#
+#CLUSTERING SUB SYSTEMS
+![](blob:https://web.whatsapp.com/50f005f9-fb7c-457d-aa73-979690e4fd8d)
  
