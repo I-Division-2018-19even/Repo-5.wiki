@@ -47,9 +47,9 @@ Design Idea No.|Objective|Score Given|Justification
 ||Efficiency|16|Produces more bubbles
 ||
 ||Ease of Use|-8|More manual force is required
-||Portability|-12|
+||Portability|-12|Carrying it is difficult
 3|Cost|0|Cost is same
-||Aesthetic|-5|
+||Aesthetic|-5|Looks are not so quite appealing
 ||Efficiency|8|Using multiple arms produces more bubbles
 ||
 ||Ease of Use|8|Controlling with phone app is more user friendly
