@@ -70,7 +70,13 @@ Design Idea No.|Objective|Score Given|Justification
 
 4.Mobility unit
 
+SUBSYSTEM LIST MODIFICATIONS:
 
+1. PRESSURE SYSTEM
+
+2. APP USAGE UNIT
+
+3. STORAGE UNIT 
 
 
 # Component Hierarchy
