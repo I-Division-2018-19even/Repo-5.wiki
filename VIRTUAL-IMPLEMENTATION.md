@@ -8,3 +8,17 @@
 ![Screenshot (11)](https://user-images.githubusercontent.com/46929816/54108325-ad05b800-4401-11e9-9464-5bf701daf289.png)
 # CIRCUIT DIAGRAM
 ![Screenshot (8)](https://user-images.githubusercontent.com/46929816/54108524-32896800-4402-11e9-8540-f0acfca34c80.png)
+## BILL OF MATERIALS
+Sl. No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
+-|-|-|-|-|-
+1|Outer container (box)|Acrylic sheet|200*200*200(l*b*h)in mms|1|Cutting and bending
+2|Inner container(box)|Acrylic sheet|150*30*70(l*b*h)in mms|1|Cutting and bending
+3|CD|Acrylic sheet|rad=60mm;( holes of 50 mm radius)|1|Cutting
+4|Fan|Readmade|-|-|-
+5|Clamps|Acrylic sheet||2|cutting,bending and drilling
+6|DC motor|-|-|-|-
+7|Power source|-|-|-|-
+8|BLDC motor|-|-|-|-
+
+
+
