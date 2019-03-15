@@ -19,6 +19,6 @@ Sl. No.|Parts Name| Material Made up of |Description|Quantity Required|Fabricati
 6|DC motor||||
 7|Power source||||
 8|BLDC motor||||
-
-
+9|Micro-controller|Arduino mega|AT2560|1|-
+10|Motor driver|-|L298N|1|
 
