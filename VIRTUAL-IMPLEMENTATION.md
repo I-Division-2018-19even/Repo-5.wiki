@@ -5,7 +5,7 @@
 ## SUBSYSTEM 2
 ![Screenshot (28)](https://user-images.githubusercontent.com/46929816/54517610-34b27000-4988-11e9-8425-d99766b86a03.png)
 ## SUBSYSTEM 3
-![Screenshot (11)](https://user-images.githubusercontent.com/46929816/54108325-ad05b800-4401-11e9-9464-5bf701daf289.png)
+![Screenshot (30)](https://user-images.githubusercontent.com/46929816/54518290-ed2ce380-4989-11e9-9ce9-f2bdde574208.png)
 # CIRCUIT DIAGRAM
 ![Screenshot (8)](https://user-images.githubusercontent.com/46929816/54108524-32896800-4402-11e9-8540-f0acfca34c80.png)
 ## BILL OF MATERIALS
