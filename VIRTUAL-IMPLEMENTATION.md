@@ -22,5 +22,5 @@ Sl. No.|Parts Name| Material Made up of |Description|Quantity Required|Fabricati
 9|Micro-controller|Arduino mega|AT2560|1|-
 10|Motor driver|-|L298N|1|
 11|Male and Female wires|
-12|Nuts and Screws|
-13
+12|Nuts and Screws|Carbon steel
+13|Mini breadboard||48-35-10;170 tie points|1|
