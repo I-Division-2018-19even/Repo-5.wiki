@@ -12,7 +12,7 @@
 Sl. No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
 -|-|-|-|-|-
 1|Outer container (box)|Acrylic sheet|200-200-200(l-b-h)in mms|1|Cutting and bending
-2|Inner container(box)|Acrylic sheet|150-30-70(l-b-h)in mms|1|Cutting and bending
+2|Inner container(box)|Foam sheet|150-30-70(l-b-h)in mms|1|Cutting and bending
 3|Disk|Acrylic sheet|rad=60mm;( holes of 50 mm radius)|1|Cutting
 4|Fan|Readmade|||
 5|Clamps|Acrylic sheet|DC motor clamp 89-30-5(l-b-h);BLDC motor clamp 91-30-5(l-b-h)|2|cutting,bending and drilling
