@@ -18,7 +18,9 @@ Sl. No.|Parts Name| Material Made up of |Description|Quantity Required|Fabricati
 5|Clamps|Acrylic sheet|DC motor clamp 89-30-5(l-b-h);BLDC motor clamp 91-30-5(l-b-h)|2|cutting,bending and drilling
 6|DC motor||||
 7|Power source||||
-8|BLDC motor||||
+8|BLDC motor||2820 Brushless DC Motor 750 KV||
 9|Micro-controller|Arduino mega|AT2560|1|-
 10|Motor driver|-|L298N|1|
-
+11|Male and Female wires|
+12|Nuts and Screws|
+13
