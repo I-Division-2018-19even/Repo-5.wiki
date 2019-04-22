@@ -15,6 +15,9 @@ Disc of radius 54mm is taken and holes of 5mm diameter are cut into one pie of t
 
 # SUBSYSTEM 2 -
 ## FABRICATION PLAN
+A L clamp is made from 2 aluminum angles of size 4 and 5
+ 
+
 ## INTERACTION ASPECT DETAILS
 ## PROGRAM
 ## BUILT SUBSYSTEM PHOTO
