@@ -4,7 +4,7 @@
 ![storageunit](https://user-images.githubusercontent.com/46929816/56483521-17714400-64e8-11e9-8246-0a323d137fa2.png)
 
 ## SUBSYSTEM 2
-![Screenshot (28)](https://user-images.githubusercontent.com/46929816/54517610-34b27000-4988-11e9-8425-d99766b86a03.png)
+![Untitled Diagram (2)](https://user-images.githubusercontent.com/46929816/56483539-38399980-64e8-11e9-9968-a6bd8af89e4d.png)
 ## SUBSYSTEM 3
 ![Screenshot (30)](https://user-images.githubusercontent.com/46929816/54518290-ed2ce380-4989-11e9-9ce9-f2bdde574208.png)
 # CIRCUIT DIAGRAM
