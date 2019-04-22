@@ -5,3 +5,21 @@
 # CIRCUIT DIAGRAM OF ENTIRE SYSTEM
 
 # BILL OF MATERIALS OF ENTIRE SYSTEM
+
+Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
+-|-|-|-|-|-|-
+1|01|Outer container (box)|Acrylic sheet|200-200-200(l-b-h)in mms|1|Laser Cutting and joining
+2|01|Inner container(box)|Foam sheet|128-82-68(l-b-h)in mms|1|Cutting,polishing and joining
+3|01|Disc|Acrylic sheet|rad=54mm;( holes of 5 mm diameter)|1|Laser Cutting
+4|01|L clamps|Readymade|2"|4 to 6|
+5|01|Hinges|Readymade|2"|2
+6|01|L Clamps|Aluminium|DC motor clamp 37-38-140(l-b-h);BLDC motor clamp 91-30-5(l-b-h)|2|cutting,bending and drilling
+7|02|DC motor|||300 rpm|
+8|03|Power source||||
+9|02|Micro BLDC motor||2820 Brushless DC Motor 750 KV||
+10|03|Micro-controller|Arduino mega|AT2560|1|-
+11|02|Motor driver|-|L298N|1|
+12|02|Male and Female wires|
+13|02|Nuts and Screws|Carbon steel
+14|02|Mini breadboard||48-35-10;170 tie points|1|
+15|03|Bluetooth module||HC-05|1|
