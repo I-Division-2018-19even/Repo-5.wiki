@@ -1,7 +1,8 @@
 # 3D MODELLING OF SUBSYSTEMS
 # FLOWCHART
 ## SUBSYSTEM 1
-![Screenshot (12)](https://user-images.githubusercontent.com/46929816/54107871-6fecf600-4400-11e9-99ae-732b98f176c3.png)
+![storageunit](https://user-images.githubusercontent.com/46929816/56483521-17714400-64e8-11e9-8246-0a323d137fa2.png)
+
 ## SUBSYSTEM 2
 ![Screenshot (28)](https://user-images.githubusercontent.com/46929816/54517610-34b27000-4988-11e9-8425-d99766b86a03.png)
 ## SUBSYSTEM 3
