@@ -3,10 +3,12 @@
 6 Acrylic sheets of size (200mm*200mm)
 Front acrylic sheet has a rectangular space of dimensions (110mm*60mm)
 Back acrylic sheet has a square space of dimension(140mm)
-Plastic container of dimensions (37*38*140)mm3 is fixed 
+Plastic container of dimensions (37*38*140)mm3 is fixed to front face.
+
+
 ## INTERACTION ASPECT DETAILS
 
-## PROGRAM
+
 ## BUILT SUBSYSTEM PHOTO
 
 # SUBSYSTEM 2 -
