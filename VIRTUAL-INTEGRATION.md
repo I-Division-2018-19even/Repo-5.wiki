@@ -3,6 +3,7 @@
 # FLOW CHART OF ENTIRE SYSTEM
 
 # CIRCUIT DIAGRAM OF ENTIRE SYSTEM
+![Screenshot (37)](https://user-images.githubusercontent.com/46929816/56603964-80f36e80-661e-11e9-9bac-8a629451dc8c.png)
 
 # BILL OF MATERIALS OF ENTIRE SYSTEM
 
