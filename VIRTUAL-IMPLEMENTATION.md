@@ -43,4 +43,4 @@ Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Require
 -|-|-|-|-|-|-
 1|03|Bluetooth module||HC-05|1||
 2|03|Male and Female wires|
-3|03|Micro-controller||Arduino mega AT2560|1|
+
