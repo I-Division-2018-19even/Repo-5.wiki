@@ -1,8 +1,10 @@
 # SUBSYSTEM 1
 ## 3D MODEL 
 ## FLOWCHART
-![storageunit](https://user-images.githubusercontent.com/46929816/56483521-17714400-64e8-11e9-8246-0a323d137fa2.png)
+![storageunit (1)](https://user-images.githubusercontent.com/46929816/56596718-b09a7a80-660e-11e9-8913-bf65fbe0094c.png)
 ## BOM
+Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
+-|-|-|-|-|-|-
 1|01|Outer container (box)|Acrylic sheet|200-200-200(l-b-h)in mms|1|Laser Cutting and joining
 2|01|Inner container(box)|Foam sheet|128-82-68(l-b-h)in mms|1|Cutting,polishing and joining
 3|01|Disc|Acrylic sheet|rad=54mm;( holes of 5 mm diameter)|1|Laser Cutting
@@ -15,6 +17,20 @@
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/46929816/56483539-38399980-64e8-11e9-9968-a6bd8af89e4d.png)
 ## CIRCUIT DIAGRAM
 ## BOM
+Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
+-|-|-|-|-|-|-
+1|02|DC motor||300 rpm|1|
+2|02|Transistor| |IC-7805|1|
+3|02|Micro BLDC motor||2820 Brushless DC Motor 750 KV|1|
+4|02|Micro-controller||Arduino mega AT2560|1|
+5|02|Motor driver||L298N|1|
+6|02|Male and Female wires|
+7|02|Nuts and Screws|Carbon steel
+8|02|Mini breadboard||48-35-10;170 tie points|1|
+9|02|Nylon rod||250mm(diameter)|1|Cut and polished
+10|02|Propeller|Readymade||1|
+11|02|Battery||12V|1|
+12|02|Power bank||10000 mAh Mi powerbank 2i|1|
 # SUBSYSTEM 3
 ## 3D MODEL
 ## FLOWCHART
@@ -23,3 +39,8 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/46929816/54108524-32896800-4402-11e9-8540-f0acfca34c80.png)
 ## BOM
 
+Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
+-|-|-|-|-|-|-
+1|03|Bluetooth module||HC-05|1||
+2|03|Male and Female wires|
+3|03|Micro-controller||Arduino mega AT2560|1|
