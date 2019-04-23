@@ -38,6 +38,8 @@ Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Require
 ## FLOWCHART
 ![Untitled Diagram (3)](https://user-images.githubusercontent.com/46929816/56483573-5bfcdf80-64e8-11e9-954b-47dd19da6e53.png)
 ## CIRCUIT DIAGRAM
+![Screenshot (37)](https://user-images.githubusercontent.com/46929816/56603964-80f36e80-661e-11e9-9bac-8a629451dc8c.png)
+
 ## BOM
 
 Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
