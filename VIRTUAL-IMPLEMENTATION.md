@@ -16,6 +16,8 @@ Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Require
 ## FLOWCHART
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/46929816/56483539-38399980-64e8-11e9-9968-a6bd8af89e4d.png)
 ## CIRCUIT DIAGRAM
+![Screenshot (8)](https://user-images.githubusercontent.com/46929816/54108524-32896800-4402-11e9-8540-f0acfca34c80.png)
+
 ## BOM
 Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
 -|-|-|-|-|-|-
@@ -36,7 +38,6 @@ Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Require
 ## FLOWCHART
 ![Untitled Diagram (3)](https://user-images.githubusercontent.com/46929816/56483573-5bfcdf80-64e8-11e9-954b-47dd19da6e53.png)
 ## CIRCUIT DIAGRAM
-![Screenshot (8)](https://user-images.githubusercontent.com/46929816/54108524-32896800-4402-11e9-8540-f0acfca34c80.png)
 ## BOM
 
 Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Required|Fabrication Process
