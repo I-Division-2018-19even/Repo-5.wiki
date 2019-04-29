@@ -1,7 +1,7 @@
 # SUBSYSTEM 1 -STORAGE UNIT
 ## FABRICATION PLAN
 Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximation time needed for fabrication
--|-|-|-|-
+-|laser cutting in rectangular space of dimensions (110mm-60mm) at a distance of 38mm from top and 102mm from bottom and 45mm from both sides.|-|-|-
 1.|Acrylic sheet(off
 6 Acrylic sheets of size (200mm-200mm)
 Front acrylic sheet 
