@@ -4,7 +4,7 @@ Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication
 -|-|-|-|-
 1.|Acrylic sheet(off
 6 Acrylic sheets of size (200mm-200mm)
-Front acrylic sheet has a rectangular space of dimensions (110mm-60mm) at a distance of 38mm from top and 102mm from bottom and 45mm from both sides.
+Front acrylic sheet 
 Back acrylic sheet has a square space of dimension(140mm) at a distance of 30mm from all sides.
 Plastic container of dimensions (37-38-140)mm3 is fixed to front face.
 Disc of radius 54mm is taken and holes of 5mm diameter are cut into one pie of the surface.
@@ -24,7 +24,7 @@ Explanation: The storage unit hold the liquid and all the components required fo
 # SUBSYSTEM 2 -
 ## FABRICATION PLAN
 Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximation time needed for fabrication
--|-|-|-|-
+-|laser cutting in rectangular space of dimensions (110mm-60mm) at a distance of 38mm from top and 102mm from bottom and 45mm from both sides.|-|-|-
 
 A L clamp is made from 2 aluminum angles of size 4 and 5. The final dimensions of it are 140mm in height, 37mm length and 38mm breadth.
 
