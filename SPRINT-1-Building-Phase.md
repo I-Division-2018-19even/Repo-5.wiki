@@ -21,13 +21,3 @@ Now for spatial interaction we can notice that we have to keep the connected dev
 ## SUBSYSTEM 1
 ![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
 
-# SUBSYSTEM 2 -
-## FABRICATION PLAN
-Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximation time needed for fabrication
--|-|-|-|-
-
-
-A L clamp is made from 2 aluminum angles of size 4 and 5. The final dimensions of it are 140mm in height, 37mm length and 38mm breadth.
-
- 
-
