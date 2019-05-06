@@ -19,6 +19,15 @@ Explanation: The storage unit hold the liquid and all the components required fo
 
 Now for spatial interaction we can notice that we have to keep the connected devices inside the subsystem 1 that means we need to store the components in the storage unit. Hence we have a possible spatial interaction.
 
+## INTERACTION ASPECT DETAILS
+ ||Sub system 1|Sub system 3
+-|-|-
+Energy interaction|0|0
+Data interaction|0|0
+Material interaction|0|0
+Spatial interaction|0|0
+No interaction between the app and the storage unit.
+
 ## BUILT SUBSYSTEM PHOTO
 
 # SUBSYSTEM 2 -
