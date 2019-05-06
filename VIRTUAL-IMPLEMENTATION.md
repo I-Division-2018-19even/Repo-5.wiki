@@ -1,6 +1,6 @@
 # SUBSYSTEM 1
 ## 3D MODEL 
-
+![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
 ## FLOWCHART
 ![storageunit (1)](https://user-images.githubusercontent.com/46929816/56596718-b09a7a80-660e-11e9-8913-bf65fbe0094c.png)
 ## BOM
@@ -14,7 +14,7 @@ Sl. No.|Sprint No.|Parts Name| Material Made up of |Description|Quantity Require
 6|01|L Clamps|Aluminium|DC motor clamp 37-38-140(l-b-h);BLDC motor clamp 91-30-5(l-b-h)|2|cutting,bending and drilling
 # SUBSYSTEM 2
 ## 3D MODEL
-![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
+
 
 ## FLOWCHART
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/46929816/56483539-38399980-64e8-11e9-9968-a6bd8af89e4d.png)
