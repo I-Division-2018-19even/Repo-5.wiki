@@ -8,7 +8,7 @@ container|off the shelf|plastic|self cut by instruments|10-15 minutes
 
 
 ## INTERACTION ASPECT DETAILS
- ||Sub system 1|Sub system 2
+ ||Sub system 2|Sub system 3
 -|-|-
 Energy interaction|0|0
 Data interaction|0|0
@@ -19,16 +19,7 @@ Explanation: The storage unit hold the liquid and all the components required fo
 
 Now for spatial interaction we can notice that we have to keep the connected devices inside the subsystem 1 that means we need to store the components in the storage unit. Hence we have a possible spatial interaction.
 
-## INTERACTION ASPECT DETAILS
- ||Sub system 1|Sub system 3
--|-|-
-Energy interaction|0|0
-Data interaction|0|0
-Material interaction|0|0
-Spatial interaction|0|0
-No interaction between the app and the storage unit.
 
-## BUILT SUBSYSTEM PHOTO
 
 # SUBSYSTEM 2 -
 ## FABRICATION PLAN
@@ -40,33 +31,3 @@ A L clamp is made from 2 aluminum angles of size 4 and 5. The final dimensions o
 
  
 
-## INTERACTION ASPECT DETAILS
- ||Sub system 1|Sub system 3
--|-|-
-Energy interaction||
-Data interaction||
-Material interaction||
-Spatial interaction||
-Explanation:||
-
-
-## PROGRAM
-## BUILT SUBSYSTEM PHOTO
-
-# SUBSYSTEM 3 - APP UNIT
-## FABRICATION PLAN
-Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximation time needed for fabrication
--|-|-|-|-
-
-## INTERACTION ASPECT DETAILS
- ||Sub system 1|Sub system 2
--|-|-
-Energy interaction||
-Data interaction||
-Material interaction||
-Spatial interaction||
-Explanation:||
-
-
-## PROGRAM
-## BUILT SUBSYSTEM PHOTO
