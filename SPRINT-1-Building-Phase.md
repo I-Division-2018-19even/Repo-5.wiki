@@ -19,5 +19,4 @@ Explanation: The storage unit hold the liquid and all the components required fo
 
 Now for spatial interaction we can notice that we have to keep the connected devices inside the subsystem 1 that means we need to store the components in the storage unit. Hence we have a possible spatial interaction.
 ## SUBSYSTEM 1
-![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
-
+![1](https://user-images.githubusercontent.com/46929816/57214937-158ba280-7009-11e9-8c34-82834ecfc13d.jpg)
