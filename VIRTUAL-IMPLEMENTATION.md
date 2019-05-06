@@ -1,5 +1,7 @@
 # SUBSYSTEM 1
 ## 3D MODEL 
+![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
+
 ## FLOWCHART
 ![storageunit (1)](https://user-images.githubusercontent.com/46929816/56596718-b09a7a80-660e-11e9-8913-bf65fbe0094c.png)
 ## BOM
