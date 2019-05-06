@@ -1,4 +1,4 @@
-#SUBSYSTEM 1
+# SUBSYSTEM 1
 The subsystem 1 mainly comprises of the storage unit. In the storage unit we have acrylic cube of 20cm length. The major parts of the second subsystem are stored in this system only. We have a container for liquid storage that produces bubbles.
 
 Part|Off the shelf/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximation time needed for fabrication
@@ -18,8 +18,8 @@ Spatial interaction|1|1
 Explanation: The storage unit hold the liquid and all the components required for the total system's working hence there is obvious material interaction.
 
 Now for spatial interaction we can notice that we have to keep the connected devices inside the subsystem 1 that means we need to store the components in the storage unit. Hence we have a possible spatial interaction.
-
-
+## SUBSYSTEM 1
+![Screenshot (2)](https://user-images.githubusercontent.com/46929816/57211902-92198380-6fff-11e9-9fc4-fc53f4cc5527.png)
 
 # SUBSYSTEM 2 -
 ## FABRICATION PLAN
