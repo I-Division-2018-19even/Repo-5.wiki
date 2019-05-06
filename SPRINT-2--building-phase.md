@@ -1,4 +1,13 @@
+## INTERACTION ASPECT DETAILS
+ ||Sub system 1|Sub system 3
+-|-|-
+Energy interaction|0|0
+Data interaction|0|0
+Material interaction|0|0
+Spatial interaction|0|0
+No interaction between the app and the storage unit.
 
+## BUILT SUBSYSTEM PHOTO
 
 ## INTERACTION ASPECT DETAILS
  ||Sub system 2|Sub system 3
